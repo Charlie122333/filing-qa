@@ -5,3 +5,4 @@ pymupdf
 scikit-learn
 pyyaml
 cryptography
+sentence-transformers
