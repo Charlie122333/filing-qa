@@ -4,3 +4,4 @@ pypdf
 pymupdf
 scikit-learn
 pyyaml
+cryptography

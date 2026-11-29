@@ -1,40 +1,55 @@
 # Decisions
 
-## 2026-11-29: Dev/test split by question, stratified by question type
+## 2026-11-29: Split by question, stratified by type
 
-**Decision.** After dropping questions with broken documents, split by question: 40 dev, the rest test, stratified on `question_type` (metrics-generated, domain-relevant, novel-generated; 50 each before dropping). Seed in config.yaml. IDs saved to splits/split.json and committed.
+**Decision.** 40 dev, 110 test (no questions dropped), stratified on `question_type`. Seed in config.yaml; IDs committed in splits/split.json.
 
-**Why.**
-- The test score should represent the intended use: a team indexes its filings once, then asks new questions about them. A question-level split tests exactly that.
-- Everything tuned on dev is global (chunk size, k, prompts, numeric tolerance). Nothing is fitted to a particular filing, so dev and test sharing filings gives little advantage.
-- With about 100 test questions, an exact dev size and type balance matter for the per-type comparisons.
+**Why.** The use case is new questions about filings already indexed. Everything tuned on dev (chunk size, k, prompts, tolerance) is global, not filing-specific. Exact dev size and type balance matter with 110 test questions.
 
-**Alternatives considered.**
-- By document: tests filings never seen during tuning, such as a new quarter's 10-Q. Costs an exact dev size (one filing has up to 7 questions) and exact type balance, and the same company's other years can still land in both sets.
-- By company: strictest, but there are few, large groups, so a handful of companies would make up all of dev and the tuned settings would reflect their layouts.
+**Rejected.** By document: tests unseen filings, but uneven dev size and type balance. By company: dev would come from a handful of companies.
 
-**Known cost.** Dev and test share filings, so a setting could happen to suit those filings' layouts. The test score doesn't show performance on filings never seen before.
+**Cost.** Dev and test share filings, so the test score doesn't measure performance on unseen filings.
 
-**Open.** Questions about the same filing aren't independent. Consider resampling filings rather than questions in the bootstrap (decide by Fri Dec 4).
+**Open.** Questions from the same filing aren't independent; consider resampling filings in the bootstrap.
 
-**Interview answer.** "I split by question because the use case is new questions about filings that are already indexed, and nothing I tuned was specific to a filing. The cost is that my test number doesn't measure performance on unseen filings. A document-level split would, at the price of uneven dev size and type balance."
+## 2026-11-29: Extract text with pypdf
 
+**Decision.** `PdfReader(path).pages[i].extract_text()`.
 
-## 2026-11-29: PDF text extraction with pypdf
+**Why.** On table pages from two companies (3M_2018_10K p.59, COCACOLA_2017_10K p.73), pypdf keeps row labels and figures on one line and preserves parenthesised negatives. PyMuPDF puts each cell on its own line. pypdf is BSD; PyMuPDF is AGPL.
 
-**Decision.** Extract page text with pypdf (`PdfReader(path).pages[i].extract_text()`).
+**Limits.** Footnote markers attach to figures ("$ 0.29 3"). Long labels can push figures to the next line. On some filings pypdf splits words ("compr ehensive", "dec ember" in BLOCK_2016_10K); check recall by filing. About a minute per filing, versus seconds for PyMuPDF; a one-time cost.
 
-**Why.** On table pages from two companies (3M_2018_10K page 59, COCACOLA_2017_10K page 73), pypdf keeps each row label on the same line as its figures, keeps the year header on one line, and preserves negative figures in parentheses. PyMuPDF's default output puts every table cell on its own line, so a reader has to count positions to match figures to rows and years. pypdf is also BSD-licensed; PyMuPDF is AGPL.
+## 2026-11-29: Rule for matching evidence pages
 
-**Risk.** Some tables may still extract badly. Known quirks: footnote markers attach to labels and figures (e.g. "$ 0.29 3", where 3 is a footnote), and a long row label occasionally pushes its figures onto the next line. Wrong-figure errors in the traces get checked against the extracted page text, and extraction problems are counted separately in the error analysis.
+**Decision.** An evidence entry passes if our page contains FinanceBench's `evidence_text_full_page`, after reducing both to numbers and words (dropping whitespace, punctuation, $, dashes, parentheses, case, Unicode variants, commas in numbers):
+- every evidence number with 2+ digits appears on our page;
+- at most 5% of the evidence page's distinct words are missing.
 
-**Interview answer.** "A PDF stores characters at positions, not tables, so every extractor is reconstructing the layout. I compared two libraries on financial-statement pages from two companies and picked the one that kept each row's label and figures together, because a scrambled table shows up downstream as the model picking the wrong figure."
+Entries that fail are checked against the 3 pages either side (scripts/diagnose_failures.py).
+
+**Why.** Different extractors never match exactly, and a similarity score can't separate cosmetic differences from a changed figure. So cosmetic differences are removed and figures must match exactly.
+
+**Result.** 172 of 189 entries passed. In all 17 failures, the dataset's page was missing 0 to 4 figures, against 5 to 132 (mostly 50+) on neighbouring pages: every one is the correct page.
+
+**Finding.** Figures identify the page; words don't. FinanceBench's text glues words ("accountspayable"), so correct pages missed up to 72% of words, overlapping with wrong pages (0.43 to 0.47). The few missing figures are punctuation artifacts ("December 31,2016" read as 31,201; years glued to figures in FinanceBench's text).
+
+**Limits.** Signs aren't checked ("(370)" = "370"). Single-digit figures get only the word tolerance.
+
+**Drop rule.** Drop a question only if a flagged entry isn't confirmed as the correct page. None were: all 150 kept. Another study reported 141 usable; the encrypted Adobe PDF, which fails to open without the `cryptography` package, may explain part of the difference.
+
+## 2026-11-29: Two-stage extraction
+
+**Decision.** The broken-document check extracts only the evidence pages. The full extraction runs in parallel and saves each filing to `data/pages/<doc_name>.parquet`, skipping finished filings on rerun.
+
+**Why.** Full extraction is slow, and a run that saves only at the end loses everything if interrupted.
 
 ## Data notes
 
-- 150 questions, 50 of each `question_type` (metrics-generated, domain-relevant, novel-generated).
-- 84 filings from 32 companies; 1 to 5 filings per company and up to 7 questions per filing.
-- Every evidence entry is in the question's own filing, so searching only that filing can always reach the evidence.
-- 35 questions have evidence on two or more distinct pages (31 with two evidence entries, 4 with three; 2 of them repeat a page). This matters for how recall@k is defined.
-- `evidence_page_num` is zero-indexed and matches pypdf's page index: page 59 of 3M_2018_10K extracted with pypdf is the evidence page.
-- `pdfs/` contains filings the questions don't use; only the 84 in the questions get extracted.
+- 150 questions, 50 per `question_type`.
+- 84 filings, 32 companies; up to 7 questions per filing.
+- All evidence is in the question's own filing.
+- 35 questions have evidence on 2+ distinct pages; this affects how recall@k is defined.
+- `evidence_page_num` is zero-indexed and matches pypdf's page index.
+- `pdfs/` holds unused filings; only the 84 are extracted.
+- ADOBE_2022_10K is encrypted; pypdf needs the `cryptography` package to open it.
