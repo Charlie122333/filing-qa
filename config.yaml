@@ -1,0 +1,6 @@
+seed: 0
+n_dev: 40
+paths:
+  financebench: data/financebench
+  pages: data/pages.parquet
+  split: splits/split.json

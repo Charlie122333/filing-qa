@@ -1,0 +1,6 @@
+pandas
+pyarrow
+pypdf
+pymupdf
+scikit-learn
+pyyaml
