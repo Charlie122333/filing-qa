@@ -44,6 +44,26 @@ Entries that fail are checked against the 3 pages either side (scripts/diagnose_
 
 **Why.** Full extraction is slow, and a run that saves only at the end loses everything if interrupted.
 
+## 2026-12-01: Retrieval searches chunks and returns pages
+
+**Decision.** Embed sub-page chunks. `search` ranks chunks, keeps the best score per page, and returns the top-k pages; B and C read whole pages.
+
+**Chunking.** Whole lines packed up to a token budget, never crossing a page break; a line over the budget is split by tokens. Compared on dev filings only: budgets of 128, 256 and 500 tokens, with and without the model's query prefix.
+
+**Why.** 75.6% of pages exceed bge-small's 512-token limit, so whole-page embeddings would drop the bottom of most pages. Small chunks embed sharply; whole pages keep table headers (year columns) that a lower chunk loses. pypdf puts table rows on separate lines, so line-based chunks don't split rows.
+
+**Consequences.** k counts pages, so the model's context is about k × 725 tokens whatever the chunk size, and chunk sizes compare fairly at equal k. Recall is measured in pages, matching the evidence labels.
+
+**Settings.** 500-token budget, no query prefix, k = 10 pages for condition B. Chosen by a rule fixed before seeing results: highest dev recall@5, then the smallest k within 5 points of recall@10. Dev recall@5 / @10: 0.55 / 0.65. Prefix never helped. Budgets differed by at most 3 questions, so the budget choice is weakly supported.
+
+**Why 500 tokens.** It had the highest dev recall@5 (0.55, against 0.475 for 128 and 256) and recall@10 (0.65), under the rule fixed before seeing results. The margin is small (3 of 40 questions), but cost points the same way: the model reads whole pages at any budget, so a smaller budget doesn't reduce what it reads, while it does multiply the chunks to embed and search (3M_2018_10K: 1,112 chunks at 128, 325 at 500).
+
+**Pipeline check.** Searching with each evidence passage finds its own page at rank 1 for 45/51 entries; misses are explained by FinanceBench's glued words and 512-token truncation.
+
+**Finding.** Recall depends on question type. Best evidence page in the top 10: metrics-generated 12/13, novel-generated 8/13, domain-relevant 6/14. Metrics questions name line items printed on the page; domain-relevant questions name concepts ("capital intensive", "what drove margin change") whose evidence pages don't share the question's words. Remaining misses rank 11 to 140.
+
+**Prediction.** B accuracy will be highest on metrics-generated and lowest on domain-relevant questions; C's gain over B will be largest on domain-relevant questions, since the agent can rewrite queries into the filing's terms.
+
 ## Data notes
 
 - 150 questions, 50 per `question_type`.
@@ -53,3 +73,4 @@ Entries that fail are checked against the 3 pages either side (scripts/diagnose_
 - `evidence_page_num` is zero-indexed and matches pypdf's page index.
 - `pdfs/` holds unused filings; only the 84 are extracted.
 - ADOBE_2022_10K is encrypted; pypdf needs the `cryptography` package to open it.
+- Page length in model tokens (sample of 500): median 725, 90th percentile about 1,100, max 2,705; 75.6% exceed the 512-token limit.

@@ -1,0 +1,90 @@
+nohup: ignoring input
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10546.97it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+== 500 tokens, 84 filings ==
+[1/84] 3M_2018_10K: already built
+[2/84] 3M_2022_10K: already built
+[3/84] 3M_2023Q2_10Q: already built
+[4/84] ACTIVISIONBLIZZARD_2019_10K: 348 chunks, largest 500 tokens
+[5/84] ADOBE_2015_10K: already built
+[6/84] ADOBE_2016_10K: already built
+[7/84] ADOBE_2017_10K: 217 chunks, largest 500 tokens
+[8/84] ADOBE_2022_10K: 189 chunks, largest 500 tokens
+[9/84] AES_2022_10K: already built
+[10/84] AMAZON_2017_10K: 182 chunks, largest 500 tokens
+[11/84] AMAZON_2019_10K: 172 chunks, largest 500 tokens
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (3633 > 512). Running this sequence through the model will result in indexing errors
+[12/84] AMCOR_2020_10K: 344 chunks, largest 500 tokens
+[13/84] AMCOR_2022_8K_dated-2022-07-01: already built
+[14/84] AMCOR_2023Q2_10Q: 80 chunks, largest 500 tokens
+[15/84] AMCOR_2023Q4_EARNINGS: 26 chunks, largest 500 tokens
+[16/84] AMCOR_2023_10K: already built
+[17/84] AMD_2015_10K: 424 chunks, largest 500 tokens
+[18/84] AMD_2022_10K: already built
+[19/84] AMERICANEXPRESS_2022_10K: already built
+[20/84] AMERICANWATERWORKS_2020_10K: 336 chunks, largest 500 tokens
+[21/84] AMERICANWATERWORKS_2021_10K: 372 chunks, largest 500 tokens
+[22/84] AMERICANWATERWORKS_2022_10K: already built
+[23/84] BESTBUY_2017_10K: already built
+[24/84] BESTBUY_2019_10K: 210 chunks, largest 500 tokens
+[25/84] BESTBUY_2023_10K: already built
+[26/84] BESTBUY_2024Q2_10Q: already built
+[27/84] BLOCK_2016_10K: already built
+[28/84] BLOCK_2020_10K: 315 chunks, largest 500 tokens
+[29/84] BOEING_2018_10K: 238 chunks, largest 500 tokens
+[30/84] BOEING_2022_10K: 318 chunks, largest 500 tokens
+[31/84] COCACOLA_2017_10K: 410 chunks, largest 500 tokens
+[32/84] COCACOLA_2021_10K: 375 chunks, largest 500 tokens
+[33/84] COCACOLA_2022_10K: 370 chunks, largest 500 tokens
+[34/84] CORNING_2020_10K: 246 chunks, largest 500 tokens
+[35/84] CORNING_2021_10K: 240 chunks, largest 500 tokens
+[36/84] CORNING_2022_10K: 276 chunks, largest 500 tokens
+[37/84] COSTCO_2021_10K: 129 chunks, largest 500 tokens
+[38/84] CVSHEALTH_2018_10K: 827 chunks, largest 500 tokens
+[39/84] CVSHEALTH_2022_10K: 462 chunks, largest 500 tokens
+[40/84] FOOTLOCKER_2022_8K_dated-2022-05-20: 5 chunks, largest 477 tokens
+[41/84] FOOTLOCKER_2022_8K_dated_2022-08-19: 56 chunks, largest 499 tokens
+[42/84] GENERALMILLS_2019_10K: 268 chunks, largest 500 tokens
+[43/84] GENERALMILLS_2020_10K: 257 chunks, largest 500 tokens
+[44/84] GENERALMILLS_2022_10K: already built
+[45/84] JOHNSON_JOHNSON_2022Q4_EARNINGS: 45 chunks, largest 500 tokens
+[46/84] JOHNSON_JOHNSON_2022_10K: already built
+[47/84] JOHNSON_JOHNSON_2023Q2_EARNINGS: 41 chunks, largest 500 tokens
+[48/84] JOHNSON_JOHNSON_2023_8K_dated-2023-08-30: already built
+[49/84] JPMORGAN_2021Q1_10Q: 373 chunks, largest 500 tokens
+[50/84] JPMORGAN_2022Q2_10Q: 414 chunks, largest 500 tokens
+[51/84] JPMORGAN_2022_10K: 875 chunks, largest 500 tokens
+[52/84] JPMORGAN_2023Q2_10Q: 471 chunks, largest 500 tokens
+[53/84] KRAFTHEINZ_2019_10K: 307 chunks, largest 500 tokens
+[54/84] LOCKHEEDMARTIN_2020_10K: 285 chunks, largest 500 tokens
+[55/84] LOCKHEEDMARTIN_2021_10K: 289 chunks, largest 500 tokens
+[56/84] LOCKHEEDMARTIN_2022_10K: already built
+[57/84] MGMRESORTS_2018_10K: already built
+[58/84] MGMRESORTS_2020_10K: 329 chunks, largest 500 tokens
+[59/84] MGMRESORTS_2022Q4_EARNINGS: already built
+[60/84] MGMRESORTS_2022_10K: 399 chunks, largest 500 tokens
+[61/84] MGMRESORTS_2023Q2_10Q: 111 chunks, largest 500 tokens
+[62/84] MICROSOFT_2016_10K: already built
+[63/84] MICROSOFT_2023_10K: already built
+[64/84] NETFLIX_2015_10K: already built
+[65/84] NETFLIX_2017_10K: already built
+[66/84] NIKE_2018_10K: 213 chunks, largest 500 tokens
+[67/84] NIKE_2019_10K: 203 chunks, largest 500 tokens
+[68/84] NIKE_2021_10K: 217 chunks, largest 500 tokens
+[69/84] NIKE_2023_10K: 204 chunks, largest 500 tokens
+[70/84] PAYPAL_2022_10K: 266 chunks, largest 500 tokens
+[71/84] PEPSICO_2021_10K: 695 chunks, largest 500 tokens
+[72/84] PEPSICO_2022_10K: 710 chunks, largest 500 tokens
+[73/84] PEPSICO_2023Q1_EARNINGS: already built
+[74/84] PEPSICO_2023_8K_dated-2023-05-05: 6 chunks, largest 488 tokens
+[75/84] PEPSICO_2023_8K_dated-2023-05-30: already built
+[76/84] PFIZER_2021_10K: already built
+[77/84] Pfizer_2023Q2_10Q: already built
+[78/84] ULTABEAUTY_2023Q4_EARNINGS: already built
+[79/84] ULTABEAUTY_2023_10K: already built
+[80/84] VERIZON_2021_10K: already built
+[81/84] VERIZON_2022_10K: already built
+[82/84] WALMART_2018_10K: 588 chunks, largest 500 tokens
+[83/84] WALMART_2019_10K: 320 chunks, largest 500 tokens
+[84/84] WALMART_2020_10K: already built
