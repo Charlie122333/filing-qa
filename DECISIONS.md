@@ -74,3 +74,32 @@ Entries that fail are checked against the 3 pages either side (scripts/diagnose_
 - `pdfs/` holds unused filings; only the 84 are extracted.
 - ADOBE_2022_10K is encrypted; pypdf needs the `cryptography` package to open it.
 - Page length in model tokens (sample of 500): median 725, 90th percentile about 1,100, max 2,705; 75.6% exceed the 512-token limit.
+
+## 2026-12-02: Model settings
+
+**Decision.** claude-haiku-5-5, effort low, max_tokens 4096, identical for all conditions. No temperature: Haiku 5.5 rejects non-default sampling parameters.
+
+**Why.** The same settings everywhere means the conditions differ only in what the model is given. Low effort keeps cost and latency down; revisit if dev answers show reasoning errors.
+
+**Consequence.** Calls aren't deterministic. Reproducibility comes from the response cache (every result can be recomputed from saved responses), and the README notes run-to-run variation.
+
+**Prompt.** Pages labelled with their stored index (matching `evidence_page_num`), in rank order, question last. The model cites label numbers, not printed page numbers.
+
+## 2026-12-02: Model settings
+
+**Decision.** claude-haiku-5-5, effort low, max_tokens 4096, identical for all conditions. No temperature: Haiku 5.5 rejects non-default sampling parameters.
+
+**Why.** The same settings everywhere means the conditions differ only in what the model is given. Low effort keeps cost and latency down; revisit if dev answers show reasoning errors.
+
+**Consequence.** Calls aren't deterministic. Reproducibility comes from the response cache, and the README notes run-to-run variation.
+
+**Prompt.** Pages labelled with their stored index (matching `evidence_page_num`), in rank order, question last. The model cites label numbers, not printed page numbers.
+
+**Not done.** Query rewriting as a separate condition (B′), to save time. Partly covered by comparing C's recall on its first search with recall across all its searches.
+
+## 2026-12-02: Dev observations, A and B (by eye, before the grader exists)
+
+- On the 15 dev questions with numeric gold answers: B about 12 correct, A about 5 (within 1%).
+- 7 of B's 9 refusals are questions whose evidence ranked below 10, so retrieval misses mostly become refusals rather than wrong answers. A answers several of the same questions by guessing.
+- B never cited a page it wasn't given.
+- For grading: gold answers are strings ("$1577.00", "65.4%"), with the scale often only in the question. A 1% tolerance lets memorised near-misses through (A's COGS 32,702 vs 32,780). Non-numeric questions must be judged on the answer text even when the model gives a figure.

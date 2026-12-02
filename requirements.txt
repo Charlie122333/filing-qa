@@ -6,3 +6,5 @@ scikit-learn
 pyyaml
 cryptography
 sentence-transformers
+anthropic
+python-dotenv
