@@ -17,3 +17,6 @@ llm:
   max_tokens: 4096
   price_input_per_mtok: 0.10
   price_output_per_mtok: 0.50
+agent:
+  max_steps: 6
+  search_k: 5

@@ -103,3 +103,11 @@ Entries that fail are checked against the 3 pages either side (scripts/diagnose_
 - 7 of B's 9 refusals are questions whose evidence ranked below 10, so retrieval misses mostly become refusals rather than wrong answers. A answers several of the same questions by guessing.
 - B never cited a page it wasn't given.
 - For grading: gold answers are strings ("$1577.00", "65.4%"), with the scale often only in the question. A 1% tolerance lets memorised near-misses through (A's COGS 32,702 vs 32,780). Non-numeric questions must be judged on the answer text even when the model gives a figure.
+
+## 2026-12-02: Dev observations, condition C (by eye, before the grader exists)
+
+- Evidence page seen: B 0.650, C first search 0.725, C all searches 0.850. Domain-relevant: 0.429 → 0.571 → 0.857. The first search (5 pages) beats B's 10 pages, so query wording matters, not just volume.
+- Numeric questions with numeric gold: C about 15/15, B 12, A 5. One (General Mills, 54.03 vs 0.54) depends on percent/ratio conversion in grading.
+- C refused 0 questions (B: 9), including about 6 where no evidence page appeared in any search; check those in the error analysis.
+- Calculator used 0.2 times per question; the model mostly does arithmetic in its reasoning.
+- Cost per question: A $0.0003, B $0.0015, C $0.0021. Median latency: 3.0 s, 2.4 s, 4.8 s.
