@@ -20,3 +20,9 @@ llm:
 agent:
   max_steps: 6
   search_k: 5
+judge:
+  model: claude-sonnet-5-5
+  effort: low
+  max_tokens: 2048
+grading:
+  tolerance: 0.01

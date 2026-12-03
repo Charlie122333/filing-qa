@@ -111,3 +111,26 @@ Entries that fail are checked against the 3 pages either side (scripts/diagnose_
 - C refused 0 questions (B: 9), including about 6 where no evidence page appeared in any search; check those in the error analysis.
 - Calculator used 0.2 times per question; the model mostly does arithmetic in its reasoning.
 - Cost per question: A $0.0003, B $0.0015, C $0.0021. Median latency: 3.0 s, 2.4 s, 4.8 s.
+
+## 2026-12-03: Grading
+
+**Decision.** A refusal is graded refused. Otherwise, if the gold answer is a single number and the model gave a value, a numeric rule decides: convert the value into the gold's units (scale from the question's wording; percent and ratio interchangeable), then correct if within 1% or if it rounds to the gold at the gold's own precision. Everything else goes to an LLM judge (claude-sonnet-5-5, effort low) that returns correct, incorrect or refused against the reference answer.
+
+**Why.** A deterministic rule for numbers avoids judge error where an exact check is possible. The rounding clause respects golds stated with few digits ("0.4%"). Signs aren't compared, because FinanceBench states amounts as magnitudes. Sonnet as judge, so the answering model doesn't grade itself.
+
+**Judge validation.** Against FinanceBench's human labels on other models' answers, sampled equally across the three labels. Tuning sample (dev questions, n = 45): agreement 0.933, κ = 0.900; 3 disagreements with no common pattern, so the prompt was left unchanged. Reported sample (test questions, n = 150): agreement [ ], κ = [ ].
+
+**Limit.** The validation answers come from 2023 models and are longer than ours; the judge's decisions on our own test answers get a separate 20-answer spot check.
+
+## 2026-12-03: Dev results, graded
+
+| Dev accuracy | A | B | C |
+|---|---|---|---|
+| All 40 | 0.375 | 0.600 | 0.925 |
+| Domain-relevant (14) | 0.429 | 0.429 | 0.929 |
+| Metrics-generated (13) | 0.308 | 0.846 | 1.000 |
+| Novel-generated (13) | 0.385 | 0.538 | 0.846 |
+
+- Numeric rule: every numeric answer graded incorrect is a genuine miss (relative errors 1.6% to 150%); no scale-conversion errors. C's 54.03% vs gold 0.54 graded correct, as intended.
+- B gains on metrics questions (retrieval works) and not on domain-relevant ones (retrieval fails); C's gain over B is largest on domain-relevant, as predicted.
+- Optimistic: dev was used for tuning, n = 40, and the judge decided 26 of C's grades.
