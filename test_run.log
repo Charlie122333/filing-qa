@@ -1,0 +1,429 @@
+nohup: ignoring input
+[1/110] financebench_id_00807: refused=False, value=0.8 ratio
+[2/110] financebench_id_01858: refused=False, value=None None
+[3/110] financebench_id_02987: refused=False, value=6.44 ratio
+[4/110] financebench_id_07966: refused=False, value=2.3 percent
+[5/110] financebench_id_03856: refused=False, value=0.85 ratio
+[6/110] financebench_id_00438: refused=False, value=41.5 percent
+[7/110] financebench_id_00591: refused=False, value=129 percent
+[8/110] financebench_id_01319: refused=False, value=0 USD millions
+[9/110] financebench_id_10420: refused=False, value=5.26 percent
+[10/110] financebench_id_06655: refused=False, value=66.62 days
+[11/110] financebench_id_08135: refused=False, value=30.8 percent
+[12/110] financebench_id_08286: refused=False, value=11588 USD millions
+[13/110] financebench_id_03882: refused=False, value=2278 USD millions
+[14/110] financebench_id_00799: refused=False, value=None None
+[15/110] financebench_id_01079: refused=True, value=None None
+[16/110] financebench_id_00684: refused=False, value=None None
+[17/110] financebench_id_01936: refused=False, value=None None
+[18/110] financebench_id_01928: refused=False, value=2400 USD millions
+[19/110] financebench_id_01930: refused=False, value=-2.5 percent
+[20/110] financebench_id_03069: refused=False, value=10 percent
+[21/110] financebench_id_00222: refused=False, value=1.2 ratio
+[22/110] financebench_id_01198: refused=False, value=44 percent
+[23/110] financebench_id_00917: refused=False, value=-13.7 percentage points
+[24/110] financebench_id_01279: refused=False, value=3645 USD millions
+[25/110] financebench_id_00563: refused=False, value=79.6 percent
+[26/110] financebench_id_00757: refused=False, value=None None
+[27/110] financebench_id_00476: refused=False, value=None None
+[28/110] financebench_id_01028: refused=False, value=None None
+[29/110] financebench_id_00723: refused=False, value=None None
+[30/110] financebench_id_01351: refused=False, value=-2.8 percentage points
+[31/110] financebench_id_05718: refused=False, value=0.4 USD billions
+[32/110] financebench_id_04254: refused=False, value=2650 USD millions
+[33/110] financebench_id_04417: refused=False, value=5000 USD millions
+[34/110] financebench_id_00685: refused=False, value=None None
+[35/110] financebench_id_00288: refused=False, value=-117 USD millions
+[36/110] financebench_id_00460: refused=False, value=0 stores
+[37/110] financebench_id_03838: refused=False, value=102.0 percent
+[38/110] financebench_id_07661: refused=False, value=1047 USD millions
+[39/110] financebench_id_10285: refused=False, value=13469 USD millions
+[40/110] financebench_id_00517: refused=False, value=50 percent
+[41/110] financebench_id_01091: refused=False, value=None None
+[42/110] financebench_id_00678: refused=False, value=None None
+[43/110] financebench_id_01290: refused=False, value=None None
+[44/110] financebench_id_00464: refused=False, value=None None
+[45/110] financebench_id_00494: refused=False, value=None None
+[46/110] financebench_id_00585: refused=False, value=5.6 percent
+[47/110] financebench_id_03473: refused=False, value=7.45 percent
+[48/110] financebench_id_09724: refused=False, value=36.53 percent
+[49/110] financebench_id_06272: refused=False, value=0.76 ratio
+[50/110] financebench_id_10130: refused=False, value=51.97 days
+[51/110] financebench_id_02981: refused=False, value=14.3 percent
+[52/110] financebench_id_01346: refused=False, value=-2.7 percentage points
+[53/110] financebench_id_00005: refused=False, value=2600 USD millions
+[54/110] financebench_id_04209: refused=False, value=64166 USD millions
+[55/110] financebench_id_05915: refused=False, value=10.47 ratio
+[56/110] financebench_id_00790: refused=False, value=None None
+[57/110] financebench_id_01107: refused=False, value=None None
+[58/110] financebench_id_01244: refused=False, value=0.545 USD per share
+[59/110] financebench_id_00839: refused=False, value=None None
+[60/110] financebench_id_00822: refused=True, value=None None
+[61/110] financebench_id_04103: refused=False, value=32.51 days
+[62/110] financebench_id_03471: refused=False, value=0.91 ratio
+[63/110] financebench_id_04854: refused=False, value=3140 USD millions
+[64/110] financebench_id_00956: refused=False, value=None None
+[65/110] financebench_id_00669: refused=False, value=None None
+[66/110] financebench_id_00651: refused=False, value=None None
+[67/110] financebench_id_01484: refused=False, value=13.5 percent
+[68/110] financebench_id_01490: refused=False, value=6.9 USD billions
+[69/110] financebench_id_01491: refused=False, value=6.8 USD billions
+[70/110] financebench_id_01487: refused=False, value=None None
+[71/110] financebench_id_00299: refused=False, value=None None
+[72/110] financebench_id_02119: refused=False, value=77 USD per share
+[73/110] financebench_id_00206: refused=False, value=None None
+[74/110] financebench_id_00394: refused=False, value=3.7 USD billions
+[75/110] financebench_id_02049: refused=False, value=None None
+[76/110] financebench_id_10499: refused=False, value=7.3 ratio
+[77/110] financebench_id_04412: refused=False, value=1.31 ratio
+[78/110] financebench_id_03031: refused=False, value=4402 USD millions
+[79/110] financebench_id_03849: refused=False, value=9.9 percent
+[80/110] financebench_id_01254: refused=False, value=None None
+[81/110] financebench_id_01911: refused=False, value=0.9 ratio
+[82/110] financebench_id_01912: refused=False, value=None None
+[83/110] financebench_id_00407: refused=True, value=None None
+[84/110] financebench_id_04302: refused=False, value=57.7 percent
+[85/110] financebench_id_03531: refused=False, value=15963 USD millions
+[86/110] financebench_id_04080: refused=False, value=4.2 ratio
+[87/110] financebench_id_01163: refused=False, value=3812 USD millions
+[88/110] financebench_id_00080: refused=False, value=None None
+[89/110] financebench_id_04980: refused=False, value=1.912 USD billions
+[90/110] financebench_id_01009: refused=False, value=None None
+[91/110] financebench_id_00735: refused=False, value=None None
+[92/110] financebench_id_01328: refused=False, value=0 USD millions
+[93/110] financebench_id_03620: refused=False, value=10670 USD millions
+[94/110] financebench_id_04481: refused=False, value=15.3 percent
+[95/110] financebench_id_01482: refused=False, value=None None
+[96/110] financebench_id_00882: refused=False, value=9000 USD millions
+[97/110] financebench_id_01476: refused=False, value=1 percentage points
+[98/110] financebench_id_00302: refused=False, value=-1.7 percent
+[99/110] financebench_id_02416: refused=False, value=None None
+[100/110] financebench_id_00283: refused=True, value=None None
+[101/110] financebench_id_02419: refused=False, value=None None
+[102/110] financebench_id_00746: refused=False, value=None None
+[103/110] financebench_id_00601: refused=False, value=None None
+[104/110] financebench_id_00603: refused=False, value=None None
+[105/110] financebench_id_00605: refused=True, value=None None
+[106/110] financebench_id_00859: refused=False, value=None None
+[107/110] financebench_id_00216: refused=False, value=0.5 ratio
+[108/110] financebench_id_00566: refused=False, value=17515 USD millions
+[109/110] financebench_id_06247: refused=False, value=37.86 days
+[110/110] financebench_id_04784: refused=False, value=-0.1 percent
+
+saved results/answers_A_test.csv
+parse errors: 0, refusals: 5
+tokens in/out: 81235 / 53834, cost if uncached: $0.0350
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   3%|▎         | 6/199 [00:00<00:12, 15.60it/s]Loading weights:  13%|█▎        | 26/199 [00:00<00:02, 57.80it/s]Loading weights:  18%|█▊        | 35/199 [00:00<00:02, 56.64it/s]Loading weights:  22%|██▏       | 43/199 [00:00<00:03, 46.04it/s]Loading weights:  25%|██▍       | 49/199 [00:01<00:03, 42.76it/s]Loading weights:  28%|██▊       | 56/199 [00:01<00:03, 38.91it/s]Loading weights:  31%|███       | 61/199 [00:01<00:03, 40.95it/s]Loading weights:  33%|███▎      | 66/199 [00:01<00:03, 37.43it/s]Loading weights:  36%|███▌      | 71/199 [00:01<00:04, 31.63it/s]Loading weights:  38%|███▊      | 75/199 [00:02<00:05, 22.85it/s]Loading weights:  45%|████▍     | 89/199 [00:02<00:02, 37.39it/s]Loading weights:  51%|█████▏    | 102/199 [00:02<00:02, 41.80it/s]Loading weights:  55%|█████▌    | 110/199 [00:02<00:01, 45.52it/s]Loading weights:  59%|█████▉    | 118/199 [00:02<00:01, 48.55it/s]Loading weights:  62%|██████▏   | 124/199 [00:03<00:02, 36.31it/s]Loading weights:  70%|███████   | 140/199 [00:03<00:01, 47.65it/s]Loading weights:  73%|███████▎  | 146/199 [00:03<00:01, 44.13it/s]Loading weights:  76%|███████▋  | 152/199 [00:03<00:01, 43.86it/s]Loading weights:  80%|████████  | 160/199 [00:03<00:00, 44.87it/s]Loading weights:  83%|████████▎ | 165/199 [00:04<00:00, 41.35it/s]Loading weights:  89%|████████▉ | 177/199 [00:04<00:00, 44.67it/s]Loading weights:  93%|█████████▎| 186/199 [00:04<00:00, 44.27it/s]Loading weights:  97%|█████████▋| 194/199 [00:04<00:00, 48.28it/s]Loading weights: 100%|██████████| 199/199 [00:04<00:00, 43.22it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/110] financebench_id_00807: refused=False, value=0.4 ratio
+[2/110] financebench_id_01858: refused=False, value=None None
+[3/110] financebench_id_02987: refused=False, value=24.26 ratio
+[4/110] financebench_id_07966: refused=False, value=1.9 percent
+[5/110] financebench_id_03856: refused=False, value=0.83 ratio
+[6/110] financebench_id_00438: refused=False, value=34.6 percent
+[7/110] financebench_id_00591: refused=False, value=155.5 percent
+[8/110] financebench_id_01319: refused=False, value=0 USD millions
+[9/110] financebench_id_10420: refused=False, value=-1.53 percent
+[10/110] financebench_id_06655: refused=False, value=93.86 days
+[11/110] financebench_id_08135: refused=False, value=30.8 percent
+[12/110] financebench_id_08286: refused=False, value=11588 USD millions
+[13/110] financebench_id_03882: refused=False, value=1615.9 USD millions
+[14/110] financebench_id_00799: refused=True, value=None None
+[15/110] financebench_id_01079: refused=False, value=121 USD millions
+[16/110] financebench_id_00684: refused=False, value=18.5 percent
+[17/110] financebench_id_01936: refused=False, value=93 USD millions
+[18/110] financebench_id_01928: refused=False, value=2018 USD millions
+[19/110] financebench_id_01930: refused=False, value=0 percent
+[20/110] financebench_id_03069: refused=True, value=None None
+[21/110] financebench_id_00222: refused=True, value=None None
+[22/110] financebench_id_01198: refused=False, value=44 percent
+[23/110] financebench_id_00917: refused=False, value=-16.8 percentage points
+[24/110] financebench_id_01279: refused=False, value=3565 USD millions
+[25/110] financebench_id_00563: refused=False, value=63.6 percent
+[26/110] financebench_id_00757: refused=False, value=None None
+[27/110] financebench_id_00476: refused=False, value=None None
+[28/110] financebench_id_01028: refused=False, value=None None
+[29/110] financebench_id_00723: refused=False, value=18.2 percent
+[30/110] financebench_id_01351: refused=False, value=-3.0 percentage points
+[31/110] financebench_id_05718: refused=False, value=0.389 USD billions
+[32/110] financebench_id_04254: refused=False, value=1832 USD millions
+[33/110] financebench_id_04417: refused=False, value=5409 USD millions
+[34/110] financebench_id_00685: refused=True, value=None None
+[35/110] financebench_id_00288: refused=False, value=-781 USD millions
+[36/110] financebench_id_00460: refused=False, value=-23 stores
+[37/110] financebench_id_03838: refused=False, value=101.5 percent
+[38/110] financebench_id_07661: refused=False, value=381.6 USD millions
+[39/110] financebench_id_10285: refused=False, value=12645 USD millions
+[40/110] financebench_id_00517: refused=False, value=83.9 percent
+[41/110] financebench_id_01091: refused=False, value=None None
+[42/110] financebench_id_00678: refused=False, value=5.3 percent
+[43/110] financebench_id_01290: refused=False, value=None None
+[44/110] financebench_id_00464: refused=False, value=None None
+[45/110] financebench_id_00494: refused=False, value=None None
+[46/110] financebench_id_00585: refused=False, value=-0.6 percent
+[47/110] financebench_id_03473: refused=False, value=1.42 percent
+[48/110] financebench_id_09724: refused=False, value=39.73 percent
+[49/110] financebench_id_06272: refused=False, value=79.82 percent
+[50/110] financebench_id_10130: refused=True, value=None None
+[51/110] financebench_id_02981: refused=False, value=10.3 percent
+[52/110] financebench_id_01346: refused=False, value=2.7 percentage points
+[53/110] financebench_id_00005: refused=False, value=2278 USD millions
+[54/110] financebench_id_04209: refused=False, value=59268 USD millions
+[55/110] financebench_id_05915: refused=False, value=17.98 ratio
+[56/110] financebench_id_00790: refused=False, value=None None
+[57/110] financebench_id_01107: refused=False, value=None None
+[58/110] financebench_id_01244: refused=False, value=0.55 USD per share
+[59/110] financebench_id_00839: refused=False, value=None None
+[60/110] financebench_id_00822: refused=False, value=16105005 votes
+[61/110] financebench_id_04103: refused=False, value=-4.88 days
+[62/110] financebench_id_03471: refused=False, value=0.68 ratio
+[63/110] financebench_id_04854: refused=False, value=3215.4 USD millions
+[64/110] financebench_id_00956: refused=False, value=None None
+[65/110] financebench_id_00669: refused=True, value=None None
+[66/110] financebench_id_00651: refused=False, value=4.0 percent
+[67/110] financebench_id_01484: refused=False, value=3.0 percent
+[68/110] financebench_id_01490: refused=False, value=20 USD billions
+[69/110] financebench_id_01491: refused=False, value=13.2 USD billions
+[70/110] financebench_id_01487: refused=False, value=0.1 percentage points
+[71/110] financebench_id_00299: refused=False, value=-473 USD millions
+[72/110] financebench_id_02119: refused=False, value=82.31 USD per share
+[73/110] financebench_id_00206: refused=False, value=None None
+[74/110] financebench_id_00394: refused=False, value=None None
+[75/110] financebench_id_02049: refused=False, value=-7 USD millions
+[76/110] financebench_id_10499: refused=False, value=6.25 ratio
+[77/110] financebench_id_04412: refused=False, value=1.33 ratio
+[78/110] financebench_id_03031: refused=False, value=5818 USD millions
+[79/110] financebench_id_03849: refused=False, value=7.9 percent
+[80/110] financebench_id_01254: refused=False, value=4.048 USD millions
+[81/110] financebench_id_01911: refused=False, value=-3.05 ratio
+[82/110] financebench_id_01912: refused=False, value=-44 percent
+[83/110] financebench_id_00407: refused=False, value=416.42 USD millions
+[84/110] financebench_id_04302: refused=False, value=55.1 percent
+[85/110] financebench_id_03531: refused=False, value=16525 USD millions
+[86/110] financebench_id_04080: refused=False, value=3.46 ratio
+[87/110] financebench_id_01163: refused=False, value=5841 USD millions
+[88/110] financebench_id_00080: refused=False, value=12416 USD millions
+[89/110] financebench_id_04980: refused=False, value=4.625 USD billions
+[90/110] financebench_id_01009: refused=False, value=None None
+[91/110] financebench_id_00735: refused=True, value=None None
+[92/110] financebench_id_01328: refused=False, value=0 USD millions
+[93/110] financebench_id_03620: refused=False, value=11840 USD millions
+[94/110] financebench_id_04481: refused=False, value=17.3 percent
+[95/110] financebench_id_01482: refused=False, value=None None
+[96/110] financebench_id_00882: refused=False, value=8400 USD millions
+[97/110] financebench_id_01476: refused=False, value=1 percentage points
+[98/110] financebench_id_00302: refused=True, value=None None
+[99/110] financebench_id_02416: refused=False, value=None None
+[100/110] financebench_id_00283: refused=True, value=None None
+[101/110] financebench_id_02419: refused=False, value=None None
+[102/110] financebench_id_00746: refused=False, value=None None
+[103/110] financebench_id_00601: refused=False, value=-0.4 percentage points
+[104/110] financebench_id_00603: refused=False, value=104.2 USD millions
+[105/110] financebench_id_00605: refused=True, value=None None
+[106/110] financebench_id_00859: refused=False, value=32502 USD millions
+[107/110] financebench_id_00216: refused=True, value=None None
+[108/110] financebench_id_00566: refused=False, value=-0.2 percent
+[109/110] financebench_id_06247: refused=False, value=28.55 days
+[110/110] financebench_id_04784: refused=False, value=0.2 percentage points
+
+saved results/answers_B_test.csv
+parse errors: 0, refusals: 11
+tokens in/out: 1376321 / 38071, cost if uncached: $0.1567
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7903.14it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/110] financebench_id_00807: refused=False, value=0.85 ratio, steps=3, searches=2
+[2/110] financebench_id_01858: refused=False, value=65 consecutive years of dividend increases, steps=2, searches=2
+[3/110] financebench_id_02987: refused=False, value=24.26 ratio, steps=4, searches=3
+[4/110] financebench_id_07966: refused=False, value=1.9 percent, steps=4, searches=4
+[5/110] financebench_id_03856: refused=False, value=0.83 ratio, steps=2, searches=2
+[6/110] financebench_id_00438: refused=False, value=34.64 percent, steps=2, searches=1
+[7/110] financebench_id_00591: refused=False, value=155.5 percent, steps=2, searches=2
+[8/110] financebench_id_01319: refused=False, value=0 USD millions, steps=2, searches=2
+[9/110] financebench_id_10420: refused=False, value=-1.42 percent, steps=2, searches=2
+[10/110] financebench_id_06655: refused=False, value=93.86 days, steps=2, searches=2
+[11/110] financebench_id_08135: refused=False, value=30.8 percent, steps=2, searches=1
+[12/110] financebench_id_08286: refused=False, value=11588 USD millions, steps=2, searches=1
+[13/110] financebench_id_03882: refused=False, value=1615.9 USD millions, steps=2, searches=1
+[14/110] financebench_id_00799: refused=False, value=0.57 ratio, steps=2, searches=1
+[15/110] financebench_id_01079: refused=False, value=None None, steps=2, searches=2
+[16/110] financebench_id_00684: refused=False, value=18.5 percent, steps=2, searches=2
+[17/110] financebench_id_01936: refused=False, value=93 USD millions, steps=2, searches=2
+[18/110] financebench_id_01928: refused=False, value=2018 USD millions, steps=2, searches=1
+[19/110] financebench_id_01930: refused=False, value=0 percent, steps=3, searches=2
+[20/110] financebench_id_03069: refused=False, value=4.18 percent, steps=2, searches=2
+[21/110] financebench_id_00222: refused=False, value=1.57 ratio, steps=4, searches=2
+[22/110] financebench_id_01198: refused=False, value=7167 USD millions, steps=6, searches=5
+[23/110] financebench_id_00917: refused=False, value=-16.8 percentage points, steps=2, searches=2
+[24/110] financebench_id_01279: refused=False, value=3565 USD millions, steps=2, searches=1
+[25/110] financebench_id_00563: refused=False, value=63.6 percent, steps=2, searches=1
+[26/110] financebench_id_00757: refused=False, value=16 percent, steps=2, searches=1
+[27/110] financebench_id_00476: refused=False, value=None None, steps=3, searches=2
+[28/110] financebench_id_01028: refused=False, value=None None, steps=3, searches=2
+[29/110] financebench_id_00723: refused=False, value=18.1 percent, steps=2, searches=2
+[30/110] financebench_id_01351: refused=False, value=-3.0 percentage points, steps=3, searches=1
+[31/110] financebench_id_05718: refused=False, value=0.389 USD billions, steps=3, searches=1
+[32/110] financebench_id_04254: refused=False, value=1832 USD millions, steps=2, searches=2
+[33/110] financebench_id_04417: refused=False, value=5409 USD millions, steps=3, searches=2
+[34/110] financebench_id_00685: refused=False, value=21.4 percent, steps=2, searches=1
+[35/110] financebench_id_00288: refused=False, value=-781 USD millions, steps=2, searches=1
+[36/110] financebench_id_00460: refused=False, value=-23 stores, steps=2, searches=1
+[37/110] financebench_id_03838: refused=False, value=101.5 percent, steps=2, searches=1
+[38/110] financebench_id_07661: refused=False, value=381.6 USD millions, steps=2, searches=1
+[39/110] financebench_id_10285: refused=False, value=12645 USD millions, steps=2, searches=1
+[40/110] financebench_id_00517: refused=False, value=38.8 percent, steps=2, searches=2
+[41/110] financebench_id_01091: refused=False, value=None None, steps=2, searches=2
+[42/110] financebench_id_00678: refused=False, value=5.3 percent, steps=2, searches=1
+[43/110] financebench_id_01290: refused=False, value=None None, steps=3, searches=2
+[44/110] financebench_id_00464: refused=False, value=None None, steps=2, searches=1
+[45/110] financebench_id_00494: refused=False, value=None None, steps=2, searches=1
+[46/110] financebench_id_00585: refused=False, value=-0.6 percent, steps=2, searches=2
+[47/110] financebench_id_03473: refused=False, value=1.42 percent, steps=2, searches=2
+[48/110] financebench_id_09724: refused=False, value=39.7 percent, steps=2, searches=2
+[49/110] financebench_id_06272: refused=False, value=0.8 ratio, steps=2, searches=1
+[50/110] financebench_id_10130: refused=False, value=63.86 days, steps=2, searches=2
+[51/110] financebench_id_02981: refused=False, value=10.3 percent, steps=2, searches=2
+[52/110] financebench_id_01346: refused=False, value=2.7 percentage points, steps=2, searches=1
+[53/110] financebench_id_00005: refused=False, value=2278 USD millions, steps=3, searches=2
+[54/110] financebench_id_04209: refused=False, value=59268 USD millions, steps=2, searches=1
+[55/110] financebench_id_05915: refused=False, value=17.98 ratio, steps=3, searches=2
+[56/110] financebench_id_00790: refused=False, value=0.85 percent of total revenues (capex/revenue), steps=3, searches=3
+[57/110] financebench_id_01107: refused=False, value=None None, steps=2, searches=2
+[58/110] financebench_id_01244: refused=False, value=0.55 USD per share, steps=2, searches=2
+[59/110] financebench_id_00839: refused=False, value=None None, steps=2, searches=1
+[60/110] financebench_id_00822: refused=False, value=16105005 votes, steps=2, searches=1
+[61/110] financebench_id_04103: refused=False, value=-3.7 days, steps=2, searches=2
+[62/110] financebench_id_03471: refused=False, value=0.68 ratio, steps=3, searches=1
+[63/110] financebench_id_04854: refused=False, value=3215.4 USD millions, steps=2, searches=1
+[64/110] financebench_id_00956: refused=False, value=1.3 percent, steps=2, searches=2
+[65/110] financebench_id_00669: refused=False, value=-0.9 percentage points, steps=2, searches=2
+[66/110] financebench_id_00651: refused=False, value=4.0 percent, steps=2, searches=2
+[67/110] financebench_id_01484: refused=False, value=3.0 percent, steps=2, searches=1
+[68/110] financebench_id_01490: refused=False, value=20 USD billions, steps=2, searches=1
+[69/110] financebench_id_01491: refused=False, value=13.2 USD billions, steps=2, searches=1
+[70/110] financebench_id_01487: refused=False, value=20.1 percent, steps=2, searches=2
+[71/110] financebench_id_00299: refused=False, value=2393 USD millions, steps=2, searches=1
+[72/110] financebench_id_02119: refused=False, value=82.31 USD per share, steps=3, searches=3
+[73/110] financebench_id_00206: refused=False, value=None None, steps=1, searches=0
+[74/110] financebench_id_00394: refused=False, value=None None, steps=2, searches=1
+[75/110] financebench_id_02049: refused=False, value=-7 USD millions, steps=2, searches=1
+[76/110] financebench_id_10499: refused=False, value=6.25 ratio, steps=2, searches=2
+[77/110] financebench_id_04412: refused=False, value=1.33 ratio, steps=2, searches=2
+[78/110] financebench_id_03031: refused=False, value=5818 USD millions, steps=3, searches=1
+[79/110] financebench_id_03849: refused=False, value=7.9 percent, steps=2, searches=2
+[80/110] financebench_id_01254: refused=False, value=4.048 USD millions, steps=2, searches=1
+[81/110] financebench_id_01911: refused=False, value=2.42 ratio, steps=2, searches=2
+[82/110] financebench_id_01912: refused=False, value=-44.4 percent, steps=2, searches=2
+[83/110] financebench_id_00407: refused=False, value=416.42 USD millions, steps=2, searches=2
+[84/110] financebench_id_04302: refused=False, value=55.1 percent, steps=2, searches=1
+[85/110] financebench_id_03531: refused=False, value=16525 USD millions, steps=2, searches=1
+[86/110] financebench_id_04080: refused=False, value=3.46 ratio, steps=2, searches=2
+[87/110] financebench_id_01163: refused=False, value=5841 USD millions, steps=2, searches=1
+[88/110] financebench_id_00080: refused=False, value=12416 USD millions, steps=2, searches=2
+[89/110] financebench_id_04980: refused=False, value=4.6 USD billions, steps=2, searches=1
+[90/110] financebench_id_01009: refused=False, value=None None, steps=3, searches=2
+[91/110] financebench_id_00735: refused=True, value=None None, steps=6, searches=8
+[92/110] financebench_id_01328: refused=False, value=0 USD millions, steps=2, searches=2
+[93/110] financebench_id_03620: refused=False, value=9068 USD millions, steps=2, searches=2
+[94/110] financebench_id_04481: refused=False, value=16.52 percent, steps=3, searches=2
+[95/110] financebench_id_01482: refused=False, value=19718780 votes for, steps=3, searches=3
+[96/110] financebench_id_00882: refused=False, value=8400 USD millions, steps=2, searches=1
+[97/110] financebench_id_01476: refused=False, value=1 percentage points, steps=2, searches=1
+[98/110] financebench_id_00302: refused=False, value=8.3 percent, steps=2, searches=1
+[99/110] financebench_id_02416: refused=False, value=None None, steps=3, searches=2
+[100/110] financebench_id_00283: refused=True, value=None None, steps=4, searches=3
+[101/110] financebench_id_02419: refused=False, value=None None, steps=2, searches=2
+[102/110] financebench_id_00746: refused=False, value=None None, steps=2, searches=1
+[103/110] financebench_id_00601: refused=False, value=-0.4 percentage points, steps=2, searches=2
+[104/110] financebench_id_00603: refused=False, value=104.2 USD millions, steps=2, searches=2
+[105/110] financebench_id_00605: refused=False, value=36.5 percent, steps=3, searches=2
+[106/110] financebench_id_00859: refused=False, value=32502 USD millions, steps=2, searches=2
+[107/110] financebench_id_00216: refused=False, value=0.54 ratio, steps=2, searches=2
+[108/110] financebench_id_00566: refused=False, value=-229 USD millions, steps=2, searches=1
+[109/110] financebench_id_06247: refused=False, value=42.69 days, steps=2, searches=2
+[110/110] financebench_id_04784: refused=False, value=0.2 percent, steps=2, searches=1
+
+saved results/answers_C_test.csv
+parse errors: 0, refusals: 2
+tokens in/out: 1868827 / 60765, cost if uncached: $0.2173
+mean steps: 2.3, mean searches: 1.7, forced stops: 2
+A test: accuracy 0.282 (31/110)
+                    mean  sum  count
+question_type                       
+domain-relevant    0.389   14     36
+metrics-generated  0.135    5     37
+novel-generated    0.324   12     37
+
+method: {'judge': 67, 'numeric': 38, 'refusal': 5}
+grade: {'incorrect': 74, 'correct': 31, 'refused': 5}
+
+numeric answers graded incorrect:
+      financebench_id     value         unit      gold  rel_error
+financebench_id_02987     6.440        ratio     24.26   0.734542
+financebench_id_07966     2.300      percent      1.9%   0.210526
+financebench_id_03856     0.850        ratio      0.83   0.024096
+financebench_id_10420     5.260      percent     -0.02   1.630000
+financebench_id_06655    66.620         days     93.86   0.290219
+financebench_id_03882  2278.000 USD millions  $1616.00   0.409653
+financebench_id_03069    10.000      percent      4.2%   1.380952
+financebench_id_04254  2650.000 USD millions  $1832.00   0.446507
+financebench_id_04417  5000.000 USD millions  $5409.00   0.075615
+financebench_id_07661  1047.000 USD millions   $382.00   1.740838
+financebench_id_10285 13469.000 USD millions $12645.00   0.065164
+financebench_id_03473     7.450      percent      0.01   6.450000
+financebench_id_09724    36.530      percent     39.7%   0.079849
+financebench_id_10130    51.970         days     63.86   0.186189
+financebench_id_02981    14.300      percent     10.3%   0.388350
+financebench_id_04209 64166.000 USD millions $59268.00   0.082642
+financebench_id_05915    10.470        ratio     17.98   0.417686
+financebench_id_04103    32.510         days      -3.7   7.786486
+financebench_id_03471     0.910        ratio      0.68   0.338235
+financebench_id_04854  3140.000 USD millions  $3215.00   0.023328
+financebench_id_10499     7.300        ratio      6.25   0.168000
+financebench_id_04412     1.310        ratio      1.33   0.015038
+financebench_id_03031  4402.000 USD millions  $5818.00   0.243383
+financebench_id_03849     9.900      percent      7.9%   0.253165
+financebench_id_04302    57.700      percent     55.1%   0.047187
+financebench_id_03531 15963.000 USD millions $16525.00   0.034009
+financebench_id_04080     4.200        ratio      3.46   0.213873
+financebench_id_04980     1.912 USD billions     $4.60   0.584348
+financebench_id_03620 10670.000 USD millions  $9068.00   0.176665
+financebench_id_04481    15.300      percent     16.5%   0.072727
+financebench_id_06247    37.860         days     42.69   0.113141
+financebench_id_04784    -0.100      percent      0.2%   0.500000
+
+saved results/graded_A_test.csv
+B test: accuracy 0.682 (75/110)
+                    mean  sum  count
+question_type                       
+domain-relevant    0.556   20     36
+metrics-generated  0.811   30     37
+novel-generated    0.676   25     37
+
+method: {'judge': 63, 'numeric': 36, 'refusal': 11}
+grade: {'correct': 75, 'incorrect': 23, 'refused': 12}
+
+numeric answers graded incorrect:
+      financebench_id     value         unit     gold  rel_error
+financebench_id_05718     0.389 USD billions    $0.40   0.027500
+financebench_id_04103    -4.880         days     -3.7   0.318919
+financebench_id_03620 11840.000 USD millions $9068.00   0.305690
+financebench_id_04481    17.300      percent    16.5%   0.048485
+financebench_id_06247    28.550         days    42.69   0.331225
+
+saved results/graded_B_test.csv
+C test: accuracy 0.827 (91/110)
+                    mean  sum  count
+question_type                       
+domain-relevant    0.778   28     36
+metrics-generated  0.946   35     37
+novel-generated    0.757   28     37
+
+method: {'judge': 70, 'numeric': 38, 'refusal': 2}
+grade: {'correct': 91, 'incorrect': 17, 'refused': 2}
+
+numeric answers graded incorrect:
+      financebench_id  value         unit  gold  rel_error
+financebench_id_10420 -1.420      percent -0.02     0.2900
+financebench_id_05718  0.389 USD billions $0.40     0.0275
+
+saved results/graded_C_test.csv
