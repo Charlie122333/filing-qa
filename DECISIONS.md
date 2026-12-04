@@ -64,6 +64,34 @@ Entries that fail are checked against the 3 pages either side (scripts/diagnose_
 
 **Prediction.** B accuracy will be highest on metrics-generated and lowest on domain-relevant questions; C's gain over B will be largest on domain-relevant questions, since the agent can rewrite queries into the filing's terms.
 
+## 2026-12-04: Test results (110 questions, run once with frozen settings)
+
+| | Accuracy | 95% CI (filing bootstrap) |
+|---|---|---|
+| A, closed book | 0.282 | 0.18 to 0.38 |
+| B, fixed RAG | 0.682 | 0.58 to 0.78 |
+| C, agent | 0.827 | 0.75 to 0.90 |
+
+| Comparison | Difference | 95% CI | Gained / lost | McNemar p |
+|---|---|---|---|---|
+| A to B | +0.400 | +0.28 to +0.53 | 49 / 5 | 4e-10 |
+| B to C | +0.145 | +0.05 to +0.24 | 19 / 3 | 0.0009 |
+
+- By type, C − B: domain-relevant +0.222, metrics +0.135, novel +0.081. Largest on domain-relevant, as predicted.
+- Evidence page seen: B 0.718, C first search 0.800, C all searches 0.864 (domain-relevant 0.583 → 0.806).
+- Resampling filings instead of questions barely widened the intervals (B: 0.591–0.764 → 0.579–0.782).
+- Cost per correct answer: A $0.0011, B $0.0021, C $0.0024. Median latency: 2.9 s, 2.0 s, 4.4 s. Refusals: 5, 12, 2. C hit the 6-step limit twice.
+
+**Decomposition.** With the evidence page seen, B and C read it equally well (0.823 vs 0.842). Without it, B mostly fails (0.323, close to A) but C mostly succeeds (0.733). Giving B the agent's recall at B's own conditional accuracies yields 0.755, so about half of C's gain comes from finding the labelled page more often, and half from succeeding without it.
+
+**Finding: labelled-page recall is a lower bound.** In 10 of C's 11 correct answers without the labelled page, C cited another page with the same information (for example, the cash-flow discussion instead of the cash-flow statement); the 11th was a conceptual answer needing no figure. FinanceBench labels one page per answer, so recall against it understates how often the information was found.
+
+**After the agent, errors move from retrieval to reading.** 15 of C's 19 failures happened with the evidence page in view, against B, whose failures are mostly questions where the evidence never arrived.
+
+**Predictions vs results.** [compare with your written predictions]
+
+**Pending (Sat).** Error analysis of C's 19 failures; spot-check of 20 judge decisions.
+
 ## Data notes
 
 - 150 questions, 50 per `question_type`.

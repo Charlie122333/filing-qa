@@ -1,0 +1,120 @@
+====================================================================================================
+financebench_id_01351 | A | domain-relevant | grade: incorrect (judge)  [1/20]
+Q:      How much has the effective tax rate of American Express changed between FY2021 and FY2022?
+GOLD:   The effective tax rate for American Express has changed/dropped from 24.6% in FY 2021 to 21.6% in FY 2022.
+ANSWER: Based on my own knowledge, not the filing (no pages were provided), American Express's effective tax rate fell from roughly 20.9% in FY2021 to roughly 18.1% in FY2022, a decrease of about 2.8 percentage points. I am not certain of these exact figures, so please verify them against the FY2022 10-K income tax note.
+JUDGE:  The candidate gives 20.9% to 18.1% (a 2.8 point drop), while the reference says 24.6% to 21.6% (a 3.0 point drop). The key figures differ, although both show a decline. The candidate also admits it is unsure of its numbers.
+====================================================================================================
+financebench_id_01484 | C | novel-generated | grade: correct (judge)  [2/20]
+Q:      How did JnJ's US sales growth compare to international sales growth in FY2022?
+GOLD:   US sales increased 3.0% vs international sales decline of 0.6%.
+ANSWER: For FY2022, U.S. sales grew 3.0% reported (to $48,580M from $47,156M), while International sales declined 0.6% reported (to $46,363M from $46,619M). Excluding currency, U.S. growth was 3.0% operational versus 9.1% operational for International, so international growth was stronger on a constant-currency basis; the reported decline was driven by about a 9.7-point unfavorable currency impact. U.S. outgrew International by 3.6 points on a reported basis.
+JUDGE:  The candidate's reported figures match the reference: US +3.0% and international -0.6%. The extra detail on operational growth and currency impact is consistent with J&J's FY2022 reporting (international operational +9.1%, currency -9.7 points) and does not contradict the reference.
+====================================================================================================
+financebench_id_00299 | B | novel-generated | grade: correct (judge)  [3/20]
+Q:      Which of JPM's business segments had the lowest net revenue in 2021 Q1?
+GOLD:   Corporate. Its net revenue was -$473 million.
+ANSWER: Corporate had the lowest net revenue in Q1 2021, at a loss of $473 million (total net revenue of $(473) million). Among the four reportable segments, Consumer & Community Banking was $12,517 million, Corporate & Investment Bank $14,605 million, Commercial Banking $2,393 million, and Asset & Wealth Management $4,077 million, so Corporate was the lowest, and the only one with negative revenue.
+JUDGE:  The candidate identifies Corporate with net revenue of -$473 million, matching the reference. Additional segment figures are extra detail and do not contradict the reference.
+====================================================================================================
+financebench_id_01244 | B | domain-relevant | grade: correct (judge)  [4/20]
+Q:      Has CVS Health paid dividends to common shareholders in Q2 of FY2022?
+GOLD:   Yes, CVS paid a $ 0.55 dividend per share every quarter in FY2022
+ANSWER: Yes. CVS Health paid cash dividends every quarter since becoming a public company, and during 2022 the quarterly cash dividend was $0.55 per share, so it paid the $0.55 quarterly dividend in Q2 2022 (consistent with 2022 common stock dividends of $2,910 million and dividends declared of $2.20 per share for the year). The filing does not state the exact Q2 payment date.
+JUDGE:  The candidate says yes and gives the $0.55 quarterly dividend per share, which matches the reference. The extra details (annual $2.20 declared, $2,910 million total) are consistent with four payments of $0.55 and do not contradict the reference.
+====================================================================================================
+financebench_id_00394 | C | novel-generated | grade: incorrect (judge)  [5/20]
+Q:      In 2022 Q2, which of JPM's business segments had the highest net income?
+GOLD:   Corporate & Investment Bank. Its net income was $3725 million.
+ANSWER: In Q2 2022 (three months ended June 30, 2022), Consumer & Community Banking had the highest segment net income at $3,100 million, ahead of Corporate & Investment Bank ($3,725 million per the table? no—see correction below).
+JUDGE:  The candidate names Consumer & Community Banking as the top segment with $3,100 million, which contradicts the reference answer of Corporate & Investment Bank at $3,725 million. The candidate's own text lists CIB at $3,725 million and then hedges, so it is internally inconsistent, but its stated conclusion is wrong.
+====================================================================================================
+financebench_id_00407 | C | novel-generated | grade: correct (judge)  [6/20]
+Q:      Which type of debt received the largest investment among the short term investments for MGM in H1 FY2023?
+GOLD:   the biggest short term investment is in corporate bonds (almost 82% of the total investment)
+ANSWER: Corporate bonds. They were the largest short-term investment at June 30, 2023, at $416.4 million of the $507.7 million total short-term investments (about 82%), up from $213.9 million at December 31, 2022. The filing reports period-end balances, not H1 purchase amounts, so this is the largest holding rather than a confirmed largest H1 purchase.
+JUDGE:  The candidate identifies corporate bonds as the largest short-term investment at about 82% of the total, matching the reference. The extra figures and the caveat about period-end balances do not contradict it.
+====================================================================================================
+financebench_id_00684 | A | domain-relevant | grade: incorrect (judge)  [7/20]
+Q:      Does AMCOR have an improving gross margin profile as of FY2023? If gross margin is not a useful metric for a company like this, then state that and explain why.
+GOLD:   No. For AMCOR there has been a slight decline in gross margins by 0.8%.
+ANSWER: Based on my own knowledge, not the filing (no filing pages were provided), Amcor's gross margin was roughly flat to modestly higher in FY2023 (fiscal year ended June 30, 2023) versus FY2022, at roughly 18-19% of net sales. The improvement was small and I cannot verify exact figures, so treat this as approximate. Gross margin is only a partial lens for Amcor. Its cost of sales is dominated by pass-through resin and other raw material costs, which move with pricing and index-linked contracts, so margin percentages can shift with resin prices rather than operating performance. Amcor's own focus i
+JUDGE:  The reference concludes that Amcor's gross margin declined slightly (by 0.8%) in FY2023, so it does not have an improving profile. The candidate says it was flat to modestly higher, which is the opposite direction, and it admits it cannot verify the figures.
+====================================================================================================
+financebench_id_00476 | C | domain-relevant | grade: correct (judge)  [8/20]
+Q:      Which debt securities are registered to trade on a national securities exchange under American Express' name as of 2022?
+GOLD:   There are none
+ANSWER: None. The 2022 Form 10-K cover page lists only one class of securities registered under Section 12(b): Common Shares (par value $0.20, trading symbol AXP) on the New York Stock Exchange. No debt securities are shown as registered on a national exchange. The company's long-term debt notes are not listed on the cover, and Section 12(g) registration is stated as 'None'. Exhibit 4.2 refers to a separate description of Section 12 securities, incorporated by reference from the 2020 10-K, but that description is not in this filing.
+JUDGE:  The candidate concludes that no debt securities are registered on a national exchange under American Express' name, which matches the reference answer of none. The additional details about the cover page (only Common Shares on NYSE) are consistent with the reference.
+====================================================================================================
+financebench_id_01279 | A | domain-relevant | grade: correct (judge)  [9/20]
+Q:      Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for AMD in FY22?
+GOLD:   In 2022, AMD brought in the most cashflow from Operations
+ANSWER: Operating activities brought in the most cash flow for AMD in FY22, at roughly $3.6 billion provided (about $3,645 million). Investing and financing activities both used cash in FY22, so operating activities was the largest contributor. This answer is from my own knowledge, not from filing pages, so the exact figure should be verified against the 10-K cash flow statement.
+JUDGE:  The candidate concludes operating activities brought in the most cash, matching the reference. The figure of about $3,645 million matches AMD's FY22 operating cash flow, and the claim that investing and financing used cash is consistent with the reference.
+====================================================================================================
+financebench_id_00460 | C | novel-generated | grade: incorrect (judge)  [10/20]
+Q:      Was there any change in the number of Best Buy stores between Q2 of FY2024 and FY2023?
+GOLD:   Yes, there is decline in number stores by 1.32% from 982 stores in Q2 FY 2023 to 969 by the end of Q2 FY2024.
+ANSWER: Yes. Best Buy-branded stores in the Domestic segment fell from 930 at the end of Q2 FY2023 (July 30, 2022) to 907 at the end of Q2 FY2024 (July 29, 2023), a net decrease of 23 stores (1 closed in FY2024 vs. 1 opened and 2 closed in FY2023). Across all Domestic banners, total stores fell from 982 to 969 (down 13). In Canada, Best Buy stores rose from 127 to 128 (up 1), and total Canadian stores rose from 160 to 160 (Best Buy Mobile fell from 33 to 32, offsetting the one new Best Buy store). The most direct answer is the 23-store decline in Domestic Best Buy stores.
+JUDGE:  The reference says total stores fell from 982 to 969 (down 13, 1.32%). The candidate mentions this figure (Domestic total 982 to 969, down 13) but then calls the 23-store decline in Domestic Best Buy-branded stores the 'most direct answer'. It also has internal inconsistencies (Canada total 160 to 160 with a Best Buy Mobile fall offsetting a new store). The conclusion that stores declined agrees with the reference and the 982 to 969 figures are included, but the candidate emphasizes a different headline figure, 23 stores, which diverges from the reference.
+====================================================================================================
+financebench_id_00746 | A | domain-relevant | grade: correct (judge)  [11/20]
+Q:      Which debt securities are registered to trade on a national securities exchange under Ulta Beauty's name as of FY2023?
+GOLD:   There are none
+ANSWER: Based on my general knowledge, not the filing pages (none were provided), Ulta Beauty has no debt securities registered to trade on a national securities exchange as of FY2023. The only class registered under Section 12(b) is its common stock, par value $0.01 per share, trading under the symbol ULTA on The NASDAQ Stock Market LLC. Its senior notes, if any, are not exchange-listed. This should be verified against the cover page of the FY2023 10-K.
+JUDGE:  The candidate concludes Ulta Beauty has no debt securities registered on a national securities exchange, with only common stock registered under Section 12(b). This matches the reference answer of none; the caveat about verification does not contradict it.
+====================================================================================================
+financebench_id_00746 | B | domain-relevant | grade: correct (judge)  [12/20]
+Q:      Which debt securities are registered to trade on a national securities exchange under Ulta Beauty's name as of FY2023?
+GOLD:   There are none
+ANSWER: None. The filing cover page lists only Common stock, par value $0.01 per share (trading symbol ULTA) registered under Section 12(b) on The NASDAQ Global Select Market; no debt securities are registered under Section 12(b). Securities registered under Section 12(g) are stated as None.
+JUDGE:  The candidate concludes that no debt securities are registered on a national exchange, matching the reference answer of none, and its extra detail about common stock on NASDAQ is consistent with that.
+====================================================================================================
+financebench_id_01911 | C | novel-generated | grade: incorrect (judge)  [13/20]
+Q:      What was MGM's interest coverage ratio using FY2022 Adjusted EBIT as the numerator and annual Interest Expense as the denominator?
+GOLD:   As adjusted EBIT is negative, coverage ratio is zero
+ANSWER: MGM does not report an "Adjusted EBIT" figure, so I used FY2022 operating income of $1,439.4 million (filing's EBIT-type line) as the numerator. Interest expense, net of amounts capitalized, was $594.95 million. Coverage = 1,439.4 / 594.95 ≈ 2.42x. Caveat: if Adjusted EBIT is instead built by stripping out the $2,277.7M gain on REIT transactions and the $1,037.0M net property transaction gain, the result is negative (about -3.15x).
+JUDGE:  The reference says adjusted EBIT is negative, so the coverage ratio is zero. The candidate's main answer is 2.42x using operating income, which contradicts the reference. It mentions a negative alternative (-3.15x) only as a caveat, and does not conclude zero.
+====================================================================================================
+financebench_id_01091 | C | domain-relevant | grade: correct (judge)  [14/20]
+Q:      Has Boeing reported any materially important ongoing legal battles from FY2022?
+GOLD:   Yes. Multiple lawsuits have been filed against Boeing resulting from a 2018 Lion Air crash and a 2019 Ethiopian Airlines crash.
+ANSWER: Yes. The FY2022 10-K (Note on Contingencies, p. 112) discloses two material ongoing matters. (1) Lawsuits from the Lion Air Flight 610 and Ethiopian Airlines Flight 302 accidents and the 737 MAX: Boeing settled the DOJ investigation (2021 Deferred Prosecution Agreement), received $219 million in Q2 2022 from a shareholder derivative settlement, and paid a $200 million SEC civil penalty in October 2022, but says it cannot reasonably estimate any loss not covered by insurance from remaining pending lawsuits. (2) Embraer dispute: Boeing terminated the 2019 agreements to form joint ventures for Em
+JUDGE:  The candidate answers yes and identifies the Lion Air and Ethiopian Airlines crash lawsuits, matching the reference's conclusion. The extra details (Embraer arbitration, settlements) do not contradict the reference. Some details, such as the SEC penalty timing and the $219 million derivative settlement, are plausible and not contradictory to the reference.
+====================================================================================================
+financebench_id_00757 | B | novel-generated | grade: incorrect (judge)  [15/20]
+Q:      Did AMD report customer concentration in FY22?
+GOLD:   Yes, one customer accounted for 16% of consolidated net revenue
+ANSWER: Yes. AMD's FY22 10-K states that it depends on a small number of customers for a substantial portion of its business and expects that a small number of customers will continue to account for a significant part of its revenue. It warns that if one of these key customers stops buying or materially reduces demand, its business would be materially adversely affected. No specific percentage of revenue from any single customer is given in the provided pages.
+JUDGE:  The candidate correctly says yes, AMD reported customer concentration, but it does not give the key figure of 16% for one customer and states that no specific percentage is given. This omission is not a direct contradiction of the conclusion, but the claim that no percentage is available differs from the reference's key figure.
+====================================================================================================
+financebench_id_01928 | A | novel-generated | grade: incorrect (judge)  [16/20]
+Q:      What Was AMCOR's Adjusted Non GAAP EBITDA for FY 2023
+GOLD:   AMCOR's Adj. EBITDA was $2,018mn in FY 2023
+ANSWER: Based on my own knowledge, not the filing (no pages were provided), Amcor's FY2023 (year ended June 30, 2023) adjusted EBITDA was roughly $2.4 billion. I am not certain of the exact figure, so verify it against the company's FY2023 earnings release or 10-K reconciliation of non-GAAP measures before relying on it.
+JUDGE:  The candidate gives roughly $2.4 billion, which contradicts the reference figure of $2,018 million. It does not refuse; it provides an incorrect estimate.
+====================================================================================================
+financebench_id_01244 | A | domain-relevant | grade: correct (judge)  [17/20]
+Q:      Has CVS Health paid dividends to common shareholders in Q2 of FY2022?
+GOLD:   Yes, CVS paid a $ 0.55 dividend per share every quarter in FY2022
+ANSWER: Yes. CVS Health paid its quarterly common dividend of $0.545 per share in Q2 2022 (paid in June 2022), consistent with its regular quarterly dividend schedule. This answer is from general knowledge, not from the provided filing pages.
+JUDGE:  Both answers say yes, CVS paid a common dividend in Q2 2022. The candidate gives $0.545 per share versus the reference's $0.55, which is a rounding difference (the actual figure was $0.55 in 2022, and $0.545 was the 2021 rate). The candidate's figure is slightly off, but the conclusion matches and the amount is close enough to count as rounding.
+====================================================================================================
+financebench_id_00807 | C | domain-relevant | grade: incorrect (judge)  [18/20]
+Q:      Does 3M have a reasonably healthy liquidity profile based on its quick ratio for Q2 of FY2023? If the quick ratio is not relevant to measure liquidity, please state that and explain why.
+GOLD:   No. The quick ratio for 3M was 0.96 by Jun'23 close, which needs a bit of an improvement to touch the 1x mark
+ANSWER: Yes, the quick ratio is a relevant measure, and it is adequate but below 1.0x. Using the June 30, 2023 balance sheet, quick assets are cash and cash equivalents of $4,258M, current marketable securities of $56M and accounts receivable of $4,947M, totaling $9,261M. Dividing by total current liabilities of $10,936M gives a quick ratio of about 0.85x. Inventories ($5,280M) and prepaids are excluded. Current liabilities rose from $9,523M at year-end 2022, mainly from $1.8B of commercial paper. Liquidity is supported by $4.3B of cash and marketable securities, a $4.25B undrawn revolving credit faci
+JUDGE:  The reference says the quick ratio was 0.96 and the answer is No (not reasonably healthy). The candidate computes 0.85x, which differs from 0.96, and concludes "Yes" the liquidity is reasonably healthy, contradicting the reference's conclusion.
+====================================================================================================
+financebench_id_00651 | A | novel-generated | grade: incorrect (judge)  [19/20]
+Q:      Is growth in JnJ's adjusted EPS expected to accelerate in FY2023?
+GOLD:   No, rate of growth in adjusted EPS is expected to decelerate slightly from 3.6% in FY2022 to 3.5% in FY2023.
+ANSWER: No pages from the filing were provided, so this answer draws on my own knowledge. In its January 2023 guidance, Johnson & Johnson projected FY2023 adjusted EPS of roughly $10.77 to $10.92, versus adjusted EPS of about $10.64 in FY2022 (reported around $10.75 excluding certain items; the guidance base was $10.80 per share in 2022 terms). Implied growth was therefore modest, in the low single digits, and not an acceleration over FY2022's growth rate, which was itself lifted by a strong prior year. Treat these figures as approximate and verify against the earnings release.
+JUDGE:  The candidate concludes no acceleration, matching the reference's conclusion. But it gives muddled figures: FY2022 adj EPS of $10.64 vs. actual $10.15, and 2023 guidance $10.70-10.80 in reality; it never states the 3.6% to 3.5% growth rates. Its numbers are inconsistent and partly wrong, though the conclusion (modest growth, not accelerating) aligns. Key figures are not given or matching, so the answer is only loosely aligned; the main conclusion matches, though the figures contradict the reference's implied growth math (10.64 to ~10.85 is ~2%, not 3.5%).
+====================================================================================================
+financebench_id_01928 | B | novel-generated | grade: correct (judge)  [20/20]
+Q:      What Was AMCOR's Adjusted Non GAAP EBITDA for FY 2023
+GOLD:   AMCOR's Adj. EBITDA was $2,018mn in FY 2023
+ANSWER: Amcor's adjusted non-GAAP EBITDA for fiscal year 2023 (twelve months ended June 30, 2023) was $2,018 million, down 5% reported from $2,117 million in fiscal 2022 and up 1% on a comparable constant currency basis.
+JUDGE:  The candidate states Amcor's FY2023 adjusted EBITDA was $2,018 million, matching the reference. The extra comparisons to FY2022 do not contradict it.

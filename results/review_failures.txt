@@ -1,0 +1,167 @@
+====================================================================================================
+financebench_id_00807 | C | domain-relevant | grade: incorrect (judge)
+  evidence pages [4]; seen in searches: [4]; cited [4, 70, 69, 71]
+  queries: ['condensed consolidated balance sheet cash and cash equivalents accounts receivable total current liabilities', 'liquidity cash, cash equivalents and marketable securities current ratio']
+  value 0.85 ratio, rel_error nan
+Q:      Does 3M have a reasonably healthy liquidity profile based on its quick ratio for Q2 of FY2023? If the quick ratio is not relevant to measure liquidity, please state that and explain why.
+GOLD:   No. The quick ratio for 3M was 0.96 by Jun'23 close, which needs a bit of an improvement to touch the 1x mark
+ANSWER: Yes, the quick ratio is a relevant measure, and it is adequate but below 1.0x. Using the June 30, 2023 balance sheet, quick assets are cash and cash equivalents of $4,258M, current marketable securities of $56M and accounts receivable of $4,947M, totaling $9,261M. Dividing by total current liabilities of $10,936M gives a quick ratio of about 0.85x. Inventories ($5,280M) and prepaids are excluded. Current liabilities rose from $9,523M at year-end 2022, mainly from $1.8B of commercial paper. Liquidity is supported by $4.3B of cash and marketable securities, a $4.25B undrawn revolving credit faci
+JUDGE:  The reference says the quick ratio was 0.96 and the answer is No (not reasonably healthy). The candidate computes 0.85x, which differs from 0.96, and concludes "Yes" the liquidity is reasonably healthy, contradicting the reference's conclusion.
+====================================================================================================
+financebench_id_10420 | C | metrics-generated | grade: incorrect (numeric)
+  evidence pages [129, 131]; seen in searches: [129, 131]; cited [129, 131]
+  queries: ['consolidated balance sheet total assets 2022 2021', 'consolidated statements of income net income attributable to AES 2022']
+  value -1.42 percent, rel_error 0.29000000000000004
+Q:      Based on the information provided primarily in the statement of financial position and the statement of income, what is AES's FY2022 return on assets (ROA)? ROA is defined as: FY2022 net income / (average total assets between FY2021 and FY2022). Round your answer to two decimal places.
+GOLD:   -0.02
+ANSWER: AES FY2022 ROA is about -1.42%. Net income (loss) was $(505) million, from the consolidated statement of operations (Page 131). Average total assets were $35,663 million, the mean of $38,363 million at 12/31/2022 and $32,963 million at 12/31/2021 (Page 129). Using net income attributable to AES instead ($(546) million) would give about -1.53%.
+====================================================================================================
+financebench_id_00799 | C | domain-relevant | grade: incorrect (judge)
+  evidence pages [51]; seen in searches: [51]; cited [51]
+  queries: ['Amcor consolidated balance sheet total current assets cash and cash equivalents receivables total current liabilities inventories']
+  value 0.57 ratio, rel_error nan
+Q:      Has AMCOR's quick ratio improved or declined between FY2023 and FY2022? If the quick ratio is not something that a financial analyst would ask about a company like this, then state that and explain why.
+GOLD:   The quick ratio has slightly improved from 0.67 times to 0.69 times between FY 2023 and FY 2022.(3.4% jump)
+ANSWER: Improved. Using the standard quick ratio, (cash and cash equivalents + trade receivables) / total current liabilities, FY2023 is (689 + 1,875) / 4,476 = 0.57, up from FY2022 at (775 + 1,935) / 5,103 = 0.53. The gain came mainly from a 16% drop in current liabilities (trade payables fell by $383M), which outweighed the decline in cash and receivables. The quick ratio is a legitimate metric for Amcor, though analysts covering a manufacturer with large inventories often lean more on the current ratio (1.19 in FY2023 vs 1.15 in FY2022) and cash ratio. Figures are in USD millions from the consolida
+JUDGE:  Both answers conclude the quick ratio improved, but the key figures differ: the reference gives 0.67 to 0.69 (a 3.4% rise), while the candidate computes 0.53 to 0.57. The candidate's values don't match the reference's, so the answer is incorrect despite the same direction.
+====================================================================================================
+financebench_id_05718 | C | metrics-generated | grade: incorrect (numeric)
+  evidence pages [85]; seen in searches: [85]; cited [85]
+  queries: ['cash flows financing activities dividends paid 2020']
+  value 0.389 USD billions, rel_error 0.027500000000000024
+Q:      How much (in USD billions) did American Water Works pay out in cash dividends for FY2020? Compute or extract the answer by primarily using the details outlined in the statement of cash flows.
+GOLD:   $0.40
+ANSWER: American Water Works paid $389 million in cash dividends in FY2020, as shown in the Consolidated Statements of Cash Flows (financing activities), which equals approximately $0.389 billion.
+====================================================================================================
+financebench_id_00460 | C | novel-generated | grade: incorrect (judge)
+  evidence pages [16]; seen in searches: [16]; cited [16, 18]
+  queries: ['number of Best Buy stores domestic store count']
+  value -23.0 stores, rel_error nan
+Q:      Was there any change in the number of Best Buy stores between Q2 of FY2024 and FY2023?
+GOLD:   Yes, there is decline in number stores by 1.32% from 982 stores in Q2 FY 2023 to 969 by the end of Q2 FY2024.
+ANSWER: Yes. Best Buy-branded stores in the Domestic segment fell from 930 at the end of Q2 FY2023 (July 30, 2022) to 907 at the end of Q2 FY2024 (July 29, 2023), a net decrease of 23 stores (1 closed in FY2024 vs. 1 opened and 2 closed in FY2023). Across all Domestic banners, total stores fell from 982 to 969 (down 13). In Canada, Best Buy stores rose from 127 to 128 (up 1), and total Canadian stores rose from 160 to 160 (Best Buy Mobile fell from 33 to 32, offsetting the one new Best Buy store). The most direct answer is the 23-store decline in Domestic Best Buy stores.
+JUDGE:  The reference says total stores fell from 982 to 969 (down 13, 1.32%). The candidate mentions this figure (Domestic total 982 to 969, down 13) but then calls the 23-store decline in Domestic Best Buy-branded stores the 'most direct answer'. It also has internal inconsistencies (Canada total 160 to 160 with a Best Buy Mobile fall offsetting a new store). The conclusion that stores declined agrees with the reference and the 982 to 969 figures are included, but the candidate emphasizes a different headline figure, 23 stores, which diverges from the reference.
+====================================================================================================
+financebench_id_00494 | C | novel-generated | grade: incorrect (judge)
+  evidence pages [8]; seen in searches: [8]; cited [7, 33, 34, 80]
+  queries: ['Boeing 2023 production rate 737 787 787 MAX forecast increase']
+  value nan nan, rel_error nan
+Q:      What production rate changes is Boeing forecasting for FY2023?
+GOLD:   Boeing forecasts an increase in the production rates for the 737, 777X and 787 aircrafts in 2023.
+ANSWER: Boeing's FY2022 10-K forecasts these production rate changes for 2023. 787: gradually increase from current low rates to 5 per month in 2023. 737: currently stabilizing at 31 per month, with plans to gradually increase rates based on market demand and supply chain capacity; no specific target is given. 777X: production is paused and expected to resume in 2023 (page 7), although the 777X-9 pause notes say it runs through 2022 and 2023 (pages 33 and 80), so the timing is inconsistent. The filing gives no 2023 rate change for the 767 (currently 3 per month) or the 777/777X combined rate (currentl
+JUDGE:  The reference says Boeing forecasts increases in production rates for the 737, 777X and 787 in 2023. The candidate agrees that 787 and 737 rates increase, but says 777X production is paused and expected to resume, with inconsistent timing, rather than a rate increase. It also gives a 787 rate of 5 per month, which is not in the reference. The candidate does not clearly confirm a 777X rate increase, so it partially deviates from the reference's conclusion.
+====================================================================================================
+financebench_id_00585 | C | novel-generated | grade: incorrect (judge)
+  evidence pages [54]; seen in searches: [54]; cited [76, 54, 75]
+  queries: ['Boeing effective income tax rate 2022 2021', 'effective tax rate income tax benefit (expense) earnings before income taxes']
+  value -0.6 percent, rel_error nan
+Q:      How does Boeing's effective tax rate in FY2022 compare to FY2021?
+GOLD:   Effective tax rate in FY2022 was 0.62%, compared to  -14.76% in FY2021.
+ANSWER: Boeing's effective tax rate moved from a benefit of 14.7% in FY2021 to an expense of 0.6% in FY2022 (the tax line was $31M expense on a $5,022M pre-tax loss in 2022, versus a $743M benefit on a $5,033M pre-tax loss in 2021). Because the company had pre-tax losses, the rates are shown on a negative-base basis: FY2022 effective rate was (0.6)% and FY2021 was 14.7%. The FY2022 rate was therefore about 15.3 percentage points lower than FY2021, driven mainly by a 23.9% valuation allowance charge in 2022 versus 10.2% in 2021 and the absence of 2021's larger deferred tax benefits.
+JUDGE:  The reference says FY2022 was 0.62% and FY2021 was -14.76%. The candidate's headline claim, an FY2021 benefit of 14.7% and an FY2022 expense of 0.6%, roughly matches. It then contradicts itself, saying 'FY2022 effective rate was (0.6)% and FY2021 was 14.7%', which flips the signs. It also says the 2022 rate was 15.3 points lower, which is consistent with 0.6 minus 14.7 only if the sign convention is -14.7 for 2021 and +0.6 for 2022, so the direction is wrong there too. The core figures are right in the first sentence, but the later signs are inconsistent and confusing.
+====================================================================================================
+financebench_id_00005 | C | domain-relevant | grade: incorrect (judge)
+  evidence pages [59]; seen in searches: [59]; cited [59]
+  queries: ['Corning total current assets total current liabilities December 31, 2022 balance sheet', 'Corning working capital liquidity 2022']
+  value 2278.0 USD millions, rel_error nan
+Q:      Does Corning have positive working capital based on FY2022 data? If working capital is not a useful or relevant metric for this company, then please state that and explain why.
+GOLD:   Yes. Corning had a positive working capital amount of $831 million by FY 2022 close. This answer considers only operating current assets and current liabilities that were clearly shown in the balance sheet.
+ANSWER: Yes. Corning had positive working capital at December 31, 2022: total current assets of $7,453 million less total current liabilities of $5,175 million gives working capital of $2,278 million (current ratio about 1.44x). Working capital is a relevant metric for Corning, since it reports a classified balance sheet and manages short-term liquidity, inventory and receivables. It is not a complete liquidity picture, though, because the company also holds large non-current debt and relies on operating cash flow ($2,615 million in 2022).
+JUDGE:  Both answers conclude Corning has positive working capital, but the key figures differ: the reference gives $831 million (using only operating current assets and liabilities), while the candidate gives $2,278 million from total current assets less total current liabilities. The figures conflict, so the candidate does not match the reference.
+====================================================================================================
+financebench_id_00790 | C | domain-relevant | grade: incorrect (judge)
+  evidence pages [107, 109]; seen in searches: [107, 109]; cited [107, 110, 109, 118, 147]
+  queries: ['capital expenditures property and equipment 2022 cash flow', 'total revenues 2022 consolidated statements of operations', 'depreciation and amortization 2022 total assets property and equipment net']
+  value 0.85 percent of total revenues (capex/revenue), rel_error nan
+Q:      Is CVS Health a capital-intensive business based on FY2022 data?
+GOLD:   Yes, CVS Health requires an extensive asset base to operate, which is evident from its ROA of only 1.82% in 2022 and 3.39% in 2021, though it should be noted that a significant portion of this asset base is goodwill, and CVS's fixed assets/total assets ratio is on the lower side of 5.6%.
+ANSWER: No, not in the usual sense. CVS's FY2022 gross capex (purchases of property and equipment) was $2,727 million against total revenues of $322,467 million, about 0.85% of revenue. Net PP&E was $12,873 million on the balance sheet, so capex was roughly 21% of net PP&E. Depreciation (about $2.4 billion) plus intangible amortization (about $1.8 billion) totals about $4.2 billion, so capex is roughly 0.65x D&A. Capex is large in absolute dollars, but the business is asset-light relative to its revenue base: it is mainly a distributor and pharmacy/PBM/insurance operation, and much of its growth comes
+JUDGE:  The reference concludes Yes, CVS is capital-intensive (requires an extensive asset base, low ROA), albeit with low fixed assets share. The candidate concludes No, asset-light relative to revenue. The conclusions conflict.
+====================================================================================================
+financebench_id_00299 | C | novel-generated | grade: incorrect (judge)
+  evidence pages [18]; seen in searches: [18]; cited [18, 159]
+  queries: ['segment results net revenue first quarter 2021 Consumer & Community Banking Corporate & Investment Bank Commercial Banking Asset & Wealth Management']
+  value 2393.0 USD millions, rel_error nan
+Q:      Which of JPM's business segments had the lowest net revenue in 2021 Q1?
+GOLD:   Corporate. Its net revenue was -$473 million.
+ANSWER: Commercial Banking had the lowest net revenue among JPMorgan's four major reportable business segments in Q1 2021, at $2,393 million (managed basis), versus CCB $12,517M, CIB $14,605M and AWM $4,077M. If the Corporate segment is included, it is lower still, at -$473 million, because it posted a net revenue loss. The filing names only the four reportable segments, so Commercial Banking is the answer on that basis.
+JUDGE:  The reference says Corporate had the lowest net revenue at -$473 million. The candidate's headline answer is Commercial Banking, though it acknowledges Corporate is lower at -$473 million if included. Because it commits to Commercial Banking as the answer, its conclusion differs from the reference.
+====================================================================================================
+financebench_id_02119 | C | novel-generated | grade: incorrect (judge)
+  evidence pages [5]; seen in searches: none; cited [80, 81, 16, 43]
+  queries: ["total stockholders' equity common shares outstanding March 31, 2021 balance sheet", 'total assets total liabilities consolidated balance sheets March 31, 2021', "preferred stock outstanding total stockholders' equity noncontrolling interests"]
+  value 82.31 USD per share, rel_error nan
+Q:      If JPM went bankrupted by the end by 2021 Q1 and liquidated all of its assets to pay its shareholders, how much could each shareholder get?
+GOLD:   They could receive $66.56 per share.
+ANSWER: Assuming liquidation at book value: total assets of $3,689,336M less total liabilities of $3,408,622M gives stockholders' equity of $280,714M. Preferred stock carrying value is $31,563M (liquidation value $31.9B), leaving common stockholders' equity of $249,151M. Common shares outstanding are 3,027.1M (4,104.9M issued less 1,077.8M treasury). That is about $82.31 per common share. This is a book-value illustration only; actual liquidation proceeds would differ from carrying values, and preferred holders would be paid first.
+JUDGE:  The candidate computes about $82.31 per common share, which does not match the reference's $66.56 per share. The reference probably uses a different method, such as tangible book value or a different share count, so the key figure differs.
+====================================================================================================
+financebench_id_00394 | C | novel-generated | grade: incorrect (judge)
+  evidence pages [20]; seen in searches: [20]; cited [20]
+  queries: ['segment results net income by business segment second quarter 2022']
+  value nan nan, rel_error nan
+Q:      In 2022 Q2, which of JPM's business segments had the highest net income?
+GOLD:   Corporate & Investment Bank. Its net income was $3725 million.
+ANSWER: In Q2 2022 (three months ended June 30, 2022), Consumer & Community Banking had the highest segment net income at $3,100 million, ahead of Corporate & Investment Bank ($3,725 million per the table? no—see correction below).
+JUDGE:  The candidate names Consumer & Community Banking as the top segment with $3,100 million, which contradicts the reference answer of Corporate & Investment Bank at $3,725 million. The candidate's own text lists CIB at $3,725 million and then hedges, so it is internally inconsistent, but its stated conclusion is wrong.
+====================================================================================================
+financebench_id_01911 | C | novel-generated | grade: incorrect (judge)
+  evidence pages [13]; seen in searches: [13]; cited [7]
+  queries: ['Adjusted EBITDA interest expense FY2022 full year', 'Adjusted Property EBITDA depreciation amortization operating income 2022']
+  value 2.42 ratio, rel_error nan
+Q:      What was MGM's interest coverage ratio using FY2022 Adjusted EBIT as the numerator and annual Interest Expense as the denominator?
+GOLD:   As adjusted EBIT is negative, coverage ratio is zero
+ANSWER: MGM does not report an "Adjusted EBIT" figure, so I used FY2022 operating income of $1,439.4 million (filing's EBIT-type line) as the numerator. Interest expense, net of amounts capitalized, was $594.95 million. Coverage = 1,439.4 / 594.95 ≈ 2.42x. Caveat: if Adjusted EBIT is instead built by stripping out the $2,277.7M gain on REIT transactions and the $1,037.0M net property transaction gain, the result is negative (about -3.15x).
+JUDGE:  The reference says adjusted EBIT is negative, so the coverage ratio is zero. The candidate's main answer is 2.42x using operating income, which contradicts the reference. It mentions a negative alternative (-3.15x) only as a caveat, and does not conclude zero.
+====================================================================================================
+financebench_id_00080 | C | domain-relevant | grade: incorrect (judge)
+  evidence pages [60]; seen in searches: [60]; cited [60]
+  queries: ['consolidated balance sheets total current assets total current liabilities', 'working capital']
+  value 12416.0 USD millions, rel_error nan
+Q:      Does Paypal have positive working capital based on FY2022 data? If working capital is not a useful or relevant metric for this company, then please state that and explain why.
+GOLD:   Yes. Paypal has a positive working capital of $ 1.6Bn as of FY2022 end.
+ANSWER: Yes. Working capital at December 31, 2022 was about $12,416 million (total current assets of $57,517M less total current liabilities of $45,101M), so it is positive. The balance sheet is presented as current/non-current, so the metric can be computed. It is distorted by customer funds: funds receivable and customer accounts ($36,357M) are roughly offset by funds payable and amounts due to customers ($40,107M). Excluding both, working capital is about $16,166M, still positive. Since PayPal's current assets and liabilities are largely pass-through customer balances and loans, the figure is of li
+JUDGE:  Both answers say working capital is positive, but the key figures differ: the reference gives about $1.6B, while the candidate gives about $12.4B (and $16.2B excluding customer funds). The candidate's figure contradicts the reference's, so it is incorrect despite the matching direction.
+====================================================================================================
+financebench_id_00735 | C | domain-relevant | grade: refused (refusal)
+  evidence pages [25]; seen in searches: none; cited [24]
+  queries: ['legal proceedings litigation contingencies', 'Item 3 Legal Proceedings PepsiCo Aquafina Frito-Lay lawsuit class action', 'Note 9 Commitments and contingencies legal proceedings reasonably possible loss', 'Contingencies: we are subject to various legal proceedings, Juice Products class action', 'PepsiCo 10-K 2022 commitments and contingencies note lawsuits plaintiffs alleging', 'Item 3. Legal Proceedings environmental proceedings $1 million threshold', 'contingent liabilities accrued legal reserves material adverse effect not expected pending cases', 'Naked Juice Tropicana lawsuit Juice Products litigation Note Commitments and Contingencies']
+  value nan nan, rel_error nan
+Q:      Has Pepsico reported any materially important ongoing legal battles from FY2022 and FY2021?
+GOLD:   No, Pepsico is not involved in material legal battles.
+ANSWER: Cannot be determined from the retrieved pages. Searches for Item 3 (Legal Proceedings) and the commitments and contingencies note returned no specific FY2022 or FY2021 case descriptions. The only relevant text (Risk Factors, page 24) says PepsiCo and its subsidiaries are party to a variety of litigation, claims, and regulatory proceedings, including advertising, product labeling, personal injury, IP, privacy, employment, tax, and environmental matters. It does not name any individual matter, its status, or a potential loss. Whether any ongoing case is materially important cannot be confirmed f
+====================================================================================================
+financebench_id_01328 | C | domain-relevant | grade: incorrect (judge)
+  evidence pages [77]; seen in searches: [77]; cited [61, 76]
+  queries: ['restructuring and impairment charges income statement 2022', 'PepsiCo consolidated statement of income selling, general and administrative expenses']
+  value 0.0 USD millions, rel_error nan
+Q:      What is the quantity of restructuring costs directly outlined in Pepsico's income statements for FY2022? If restructuring costs are not explicitly outlined then state 0.
+GOLD:   Pepsico's restructuring costs in FY2022 amounted to $411 million .
+ANSWER: 0. PepsiCo's FY2022 Consolidated Statement of Income has no restructuring line item. The lines are Net Revenue, Cost of sales, SG&A, Gain associated with the Juice Transaction, Impairment of intangible assets, and Other pension and retiree medical benefits income. The $411 million of 2019 Productivity Plan restructuring and impairment charges is spread across cost of sales ($33M), SG&A ($347M) and other pension and retiree medical benefits expense ($31M), and is disclosed only in Note 3, not on the income statement face.
+JUDGE:  The reference answer says restructuring costs were $411 million, while the candidate answers 0 on the grounds that no restructuring line appears on the income statement face. Although the candidate mentions $411 million, its final answer of 0 conflicts with the reference's conclusion.
+====================================================================================================
+financebench_id_00283 | C | novel-generated | grade: refused (refusal)
+  evidence pages [40]; seen in searches: none; cited [13, 36]
+  queries: ['Upjohn spin-off expected payment future', 'Viatris Upjohn combination separation costs expected to pay tax-free spin-off', 'Upjohn Business spin-off Mylan Viatris payment to Pfizer billion expected']
+  value nan nan, rel_error nan
+Q:      How much does Pfizer expect to pay to spin off Upjohn in the future in USD million?
+GOLD:   77.78
+ANSWER: The filing does not state any expected future payment by Pfizer to spin off Upjohn. The closest disclosures are that, under the 2020 spin-off and Upjohn/Mylan (Viatris) combination agreements, net amounts due to Viatris were $25 million as of July 2, 2023 (down from $94 million at December 31, 2022), and that Viatris and Pfizer indemnify each other for certain assumed liabilities. Those are amounts already owed under interim agreements, not an expected spin-off cost, so I cannot determine the figure.
+====================================================================================================
+financebench_id_02419 | C | novel-generated | grade: incorrect (judge)
+  evidence pages [40]; seen in searches: none; cited [13, 36, 59]
+  queries: ['spin-off separation of business segment', 'Upjohn Mylan combination separation Viatris']
+  value nan nan, rel_error nan
+Q:      As of Q2'2023, is Pfizer spinning off any large business segments?
+GOLD:   Yes, it's spinning off Upjohn.
+ANSWER: No. As of the Q2 2023 10-Q (quarter ended July 2, 2023), Pfizer did not disclose any planned spin-off of a large business segment. The only spin-off referenced is the completed 2020 spin-off of the Upjohn Business, which combined with Mylan to form Viatris; the filing mentions it only in connection with ongoing indemnities and amounts due to Viatris. The filing's main corporate transaction is the proposed acquisition of Seagen, financed with $31 billion of notes issued in May 2023, and the company said that financing does not involve monetizing its Haleon stake. Pfizer's operating segments are
+JUDGE:  The reference says Pfizer is spinning off Upjohn (answer: yes). The candidate says no, noting Upjohn spin-off was completed in 2020, so it reaches the opposite conclusion from the reference.
+====================================================================================================
+financebench_id_00216 | C | domain-relevant | grade: incorrect (judge)
+  evidence pages [55]; seen in searches: [55]; cited [55, 56, 41, 81]
+  queries: ['consolidated balance sheet total current liabilities cash and cash equivalents accounts receivable 2022', 'liquidity cash flow from operations current assets current liabilities working capital deficit']
+  value 0.54 ratio, rel_error nan
+Q:      Does Verizon have a reasonably healthy liquidity profile based on its quick ratio for FY 2022? If the quick ratio is not relevant to measure liquidity, please state that and explain why.
+GOLD:   No. The quick ratio was approximately 0.54 for Verizon. It indicated that Verizon does not have a healthy liquidity profile.
+ANSWER: Verizon's FY2022 quick ratio is about 0.54x, calculated as (cash and cash equivalents $2,605M + accounts receivable, net $24,506M) / total current liabilities $50,171M = $27,111M / $50,171M. A quick ratio below 1.0 means quick assets cover only about half of current liabilities, so on this metric alone the position looks thin. The quick ratio is still a useful but limited measure for Verizon. Its current liabilities include about $10.0B of debt maturing within a year and about $6.6B of contract liabilities, which are settled through service delivery rather than cash. Its receivables are also h
+JUDGE:  The candidate computes the same quick ratio of about 0.54, but concludes that Verizon's liquidity profile looks reasonably healthy, whereas the reference concludes it does not have a healthy liquidity profile based on the quick ratio. The conclusions conflict.

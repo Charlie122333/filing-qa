@@ -9,3 +9,4 @@ sentence-transformers
 anthropic
 python-dotenv
 pytest
+tabulate
