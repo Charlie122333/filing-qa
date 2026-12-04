@@ -162,3 +162,10 @@ Entries that fail are checked against the 3 pages either side (scripts/diagnose_
 - Numeric rule: every numeric answer graded incorrect is a genuine miss (relative errors 1.6% to 150%); no scale-conversion errors. C's 54.03% vs gold 0.54 graded correct, as intended.
 - B gains on metrics questions (retrieval works) and not on domain-relevant ones (retrieval fails); C's gain over B is largest on domain-relevant, as predicted.
 - Optimistic: dev was used for tuning, n = 40, and the judge decided 26 of C's grades.
+
+
+## 2026-12-04: Judge spot-check (20 random judge decisions on test answers, across A, B and C)
+
+- Agree with the judge on 18/20.
+- 2 debatable, both strict: 00460 (C answered "yes, declined" and included the gold's 982→969, but led with another figure) and 00757 (B answered "yes" correctly, without the 16% figure). One from each of B and C, so no sign of bias toward a condition.
+- Consistent with the validation finding that the judge's errors lean strict.
